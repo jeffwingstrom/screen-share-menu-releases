@@ -1,0 +1,34 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ScreenShareMenu</title>
+        <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
+        <item>
+            <title>1.16</title>
+            <pubDate>Sun, 27 Dec 2026 17:39:11 -0600</pubDate>
+            <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Screen Share Menu can now update itself.
+
+**Updates**
+- The app checks for a new version once a day. When there is one, the menu shows **Update to** and the version number
+- Choose **Check for Updates…** in the menu to check right away
+- To stop the daily check, turn off **Check for updates automatically** in Settings
+- To check, the app downloads a small file from GitHub. It doesn't send your settings, or any information about your Macs
+
+**Fixed**
+- The app can quit while a sheet, such as the host editor, is open in Settings
+
+Your saved hosts, subnets and settings carry over.
+
+]]></description>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.16/ScreenShareMenu-1.16.dmg" length="2914900" type="application/octet-stream" sparkle:edSignature="UQAtl6RB0q+/tvKshwXdSp3LxTsUKDKCYoJkhNzY7S/MVt/nuAZOeueqctfU0VpIL5e+T36Ii8+OMMVTmYOMBg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: nTQ5fcYCC3Bo+hPiVFLNMaGgEcJ95wnXGBW4zldFahFZgtdYlDRqn4rc5+Rz4XxSEE3aTcFwECnmE5a8bIwZAw==
+length: 1935
+-->
