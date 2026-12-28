@@ -5,25 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.19.1</title>
-            <pubDate>Mon, 28 Dec 2026 02:49:37 -0600</pubDate>
+            <title>1.20</title>
+            <pubDate>Mon, 28 Dec 2026 15:03:50 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>61</sparkle:version>
-            <sparkle:shortVersionString>1.19.1</sparkle:shortVersionString>
+            <sparkle:version>63</sparkle:version>
+            <sparkle:shortVersionString>1.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Settings now gives the right steps for allowing full screen on every version of macOS.
+            <description sparkle:format="markdown"><![CDATA[You can now choose where a scan looks for SSH servers right in a subnet's menu.
 
-- On macOS 27.3 or later, a note appears beside the System Settings window and shows what to click there. It follows the window, and stays until you close it or quit System Settings
-- On macOS 27.0 to 27.2, the steps name the list as it appears in System Settings: **Device Control and Data Access**. On macOS 26 or earlier, it's still **Accessibility**
-- Before macOS 27.3, the button is now **Allow…**. System Settings no longer opens at the same time as the message from macOS, before the app is in the list
-- Settings notices when you have given permission, without a click on its window
-- The steps call the app **ScreenShareMenu**, as System Settings does
+- **SSH scan** is next to the **Scan** button: **Off**, **Macs only** or **All devices**. It's the same choice as in **Edit Subnets**, and each subnet has its own
+- The list changes right away to match. Click **Scan** to look again with the new choice
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.19.1/ScreenShareMenu-1.19.1.dmg" length="3198115" type="application/octet-stream" sparkle:edSignature="3DoZ0XfnP2nlde5x+MCWs/U7ThpzDdg4jj3WR+IqcbdwK70Gh3ATzbDXdcN4dyV0i4KIHkPfJkTNXJBAup6OBg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.20/ScreenShareMenu-1.20.dmg" length="3206858" type="application/octet-stream" sparkle:edSignature="7ZRNBeDbm6Isr+mtlDWNdUo7cTdDpQzq5EkbzFlYrwgHLxvkNy9CuCSQbVpoeMuavutRfWuTCKyMcVoA41usCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LFjJHqXgZddoUhXYzseZb+VBqVGFbOsNXGrEFnu3miEdJw+bTGV/hKtfr4o+dlCzKUx/LYl+Wq0j5kFsXbt+Dw==
-length: 2109
+edSignature: xBc8x4bvwxBFq70ZpLjlOicqrIQwLDN7hTKTu008mQQGiYoy2PLP0McfracfylzMaJHy0tjDvVyrGEIVaOFkDA==
+length: 1682
 -->
