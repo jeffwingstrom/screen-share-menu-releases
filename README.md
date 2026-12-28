@@ -76,7 +76,7 @@ Point to a subnet to see the Macs in it, each with its IP address and how long i
 
 ### Settings
 
-<img src="docs/images/settings.png" width="880" alt="The Settings window, with a table of saved hosts above the default options">
+<img src="docs/images/settings.png" width="623" alt="The Settings window, with a table of saved hosts above the default options">
 
 The table lists your saved hosts, and shows what each one will use when you connect, including the defaults. An icon is in color if the option is on, and gray if it is off. Click it to switch.
 
@@ -88,7 +88,7 @@ The table lists your saved hosts, and shows what each one will use when you conn
 
 Clicking an icon sets that option for the one host, so it no longer follows the default. To follow the default again, double-click the host and choose **Use default**.
 
-**Host** and **IP** show how to reach each Mac. The one you saved is in black, or white in dark mode, and is what the app connects to. The gray one was looked up while Settings was open, and is only for information. A dash means there is nothing to show. A port appears only if it isn't 5900.
+**IP** is in black, or white in dark mode, if you saved the host by its address. For a host saved by name, the address is gray. It was looked up while Settings was open, and is only for information, because the app connects to the name. A dash means that no address was found. To see everything that was saved, double-click the host.
 
 To change the table:
 
@@ -100,13 +100,13 @@ Below the table are the defaults for new connections, the subnets to scan, and t
 
 ### The host editor
 
-<img src="docs/images/host-editor.png" width="880" alt="The Edit Host sheet, with the host's name, address, port, options and MAC address">
+<img src="docs/images/host-editor.png" width="623" alt="The Edit Host sheet, with the host's name, address, port, options and MAC address">
 
 Opens when you add or edit a saved host. **High Performance**, **Scaling** and **Full Screen** follow the defaults unless you choose something else here.
 
 ### The subnet editor
 
-<img src="docs/images/subnet-editor.png" width="880" alt="The Subnets sheet, with a name, range, name server and SSH scan choice for each of two subnets">
+<img src="docs/images/subnet-editor.png" width="623" alt="The Subnets sheet, with a name, range, name server and SSH scan choice for each of two subnets">
 
 Opens from **Edit Subnets** in the menu or in Settings. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu.
 
