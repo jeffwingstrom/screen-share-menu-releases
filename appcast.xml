@@ -5,22 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.20</title>
-            <pubDate>Mon, 28 Dec 2026 15:03:50 -0600</pubDate>
+            <title>1.21</title>
+            <pubDate>Mon, 28 Dec 2026 15:40:34 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>63</sparkle:version>
-            <sparkle:shortVersionString>1.20</sparkle:shortVersionString>
+            <sparkle:version>65</sparkle:version>
+            <sparkle:shortVersionString>1.21</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now choose where a scan looks for SSH servers right in a subnet's menu.
+            <description sparkle:format="markdown"><![CDATA[The Settings window can now be much smaller.
 
-- **SSH scan** is next to the **Scan** button: **Off**, **Macs only** or **All devices**. It's the same choice as in **Edit Subnets**, and each subnet has its own
-- The list changes right away to match. Click **Scan** to look again with the new choice
+- The smallest size is about 40% narrower and 15% shorter, and the window opens at a smaller size on a new Mac
+- The table of saved hosts no longer has the **Host** and **MAC Address** columns. To see or change them, double-click the host
+- The settings below the table rearrange to fit a narrow window
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.20/ScreenShareMenu-1.20.dmg" length="3206858" type="application/octet-stream" sparkle:edSignature="7ZRNBeDbm6Isr+mtlDWNdUo7cTdDpQzq5EkbzFlYrwgHLxvkNy9CuCSQbVpoeMuavutRfWuTCKyMcVoA41usCg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.21/ScreenShareMenu-1.21.dmg" length="3237228" type="application/octet-stream" sparkle:edSignature="o7vIp5A2HN+FG0sgja6ucvshimHiBKGE7QBQuc+fYo7XDYWNvOYXlEZSZquW/9q7/RCl7sOrXoEZqnmxx42BDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xBc8x4bvwxBFq70ZpLjlOicqrIQwLDN7hTKTu008mQQGiYoy2PLP0McfracfylzMaJHy0tjDvVyrGEIVaOFkDA==
-length: 1682
+edSignature: WfVy4ZbkVGF4ihWlfFw4+uwB4qk+JNsWeXwTcZ7CoPhxYoyPXUZu4AkBuXSE01YgkBx8ycBOs/4a5xEbS7jYCQ==
+length: 1698
 -->
