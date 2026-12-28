@@ -5,30 +5,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.16</title>
-            <pubDate>Sun, 27 Dec 2026 17:39:11 -0600</pubDate>
+            <title>1.17</title>
+            <pubDate>Sun, 27 Dec 2026 18:33:33 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>47</sparkle:version>
-            <sparkle:shortVersionString>1.16</sparkle:shortVersionString>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>1.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Screen Share Menu can now update itself.
+            <description sparkle:format="markdown"><![CDATA[Screen Share Menu can now keep your settings the same on all your Macs.
 
-**Updates**
-- The app checks for a new version once a day. When there is one, the menu shows **Update to** and the version number
-- Choose **Check for Updates…** in the menu to check right away
-- To stop the daily check, turn off **Check for updates automatically** in Settings
-- To check, the app downloads a small file from GitHub. It doesn't send your settings, or any information about your Macs
+**Sync with iCloud**
+- Turn on **Sync with iCloud** in Settings on each Mac that uses the same Apple Account. It is off until you do
+- It syncs saved hosts, subnets, and the defaults for High Performance mode, scaling and full screen
+- The first time, the lists from your Macs are combined. If two Macs have the same host or subnet, the one from the Mac that started to sync first is kept
+- Deleting a host or subnet removes it from every Mac that syncs. So does **Reset All Settings**
+- The names, addresses and MAC addresses of your hosts are stored in your own iCloud account. If they belong to an employer, check that this is allowed
 
-**Fixed**
-- The app can quit while a sheet, such as the host editor, is open in Settings
-
-Your saved hosts, subnets and settings carry over.
+**Menu**
+- The app's version is at the bottom of the menu
+- Other devices with SSH now have an **SSH** button too
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.16/ScreenShareMenu-1.16.dmg" length="2914900" type="application/octet-stream" sparkle:edSignature="UQAtl6RB0q+/tvKshwXdSp3LxTsUKDKCYoJkhNzY7S/MVt/nuAZOeueqctfU0VpIL5e+T36Ii8+OMMVTmYOMBg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.17/ScreenShareMenu-1.17.dmg" length="3040961" type="application/octet-stream" sparkle:edSignature="hWWeReHQIqQ5f0lodPOhZSmU3/wlBG+wMt87AigyDiFoqCETVKM6fjlqgIpKWxutSvnS28hXfPKnWus84zJYDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nTQ5fcYCC3Bo+hPiVFLNMaGgEcJ95wnXGBW4zldFahFZgtdYlDRqn4rc5+Rz4XxSEE3aTcFwECnmE5a8bIwZAw==
-length: 1935
+edSignature: xCmfpW7rpgRhXII/4DixS2wC5J0gKnIsECjQfWeAIvLHgjs8L0G1Crbj3ydAXbyuCaaluc/5D0idBoop99jIDQ==
+length: 2175
 -->
