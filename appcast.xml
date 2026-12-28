@@ -5,29 +5,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.18</title>
-            <pubDate>Sun, 27 Dec 2026 22:16:40 -0600</pubDate>
+            <title>1.19</title>
+            <pubDate>Sun, 27 Dec 2026 22:58:24 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+            <sparkle:version>57</sparkle:version>
+            <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now skip full screen for one connection, and the Settings window is easier to read.
+            <description sparkle:format="markdown"><![CDATA[The menu now shows what kind of Mac each one on your local network is, and each subnet has its own SSH choice.
 
-**Skip full screen once**
-- Hold the Shift key while the menu is open. Each Mac that would open in full screen says **in a window**
-- Keep holding Shift and click one to connect without full screen. Your settings don't change
-- For a saved host with a submenu, **Connect** changes to **Connect in a Window**
+**Models**
+- Each Mac under Local Network (Bonjour) has its icon and model, such as **MacBook Air**. The model is left out if the Mac's name already says it
+- Intel Macs are marked **Intel**
 
-**Menu and Settings**
-- When a new version is available, the menu marks it with ⬆️
-- The list in Settings has a **Saved Hosts** header, and the window's title is centered
-- Settings says how often the app checks for updates, and what happens when it finds one
+**High Performance mode**
+- The app no longer requests High Performance mode for Intel Macs, which can't use it
+- Settings shows **N/A on Intel** for those hosts. The app learns this when the Mac appears on your local network, and remembers it for saved hosts
+
+**Subnets and SSH**
+- Each subnet now has its own **SSH scan** choice in **Edit Subnets**: **Off**, **Macs only** or **All devices**. This replaces the setting for all subnets, and your subnets keep what you had chosen
+
+**Menu**
+- Hold the Option key to see the scaling, full screen and High Performance icons of each saved host, and click one to change it. While they show, clicking the host's name does nothing
+- A new line at the bottom reminds you that holding Shift opens a session in a window
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.18/ScreenShareMenu-1.18.dmg" length="3058992" type="application/octet-stream" sparkle:edSignature="DOo04lByy9mQ1Nrdek1Zc93HZkIzZ90Zv9TK8gp6ZIs4j2RlNQEwE0W2cdXom+u1Oam6pKgBIoT0HgetolOzAA=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.19/ScreenShareMenu-1.19.dmg" length="3118911" type="application/octet-stream" sparkle:edSignature="Ra6fnKmi7+ablrpZZtvod7j+GLiWFv9R/8LjgdfPgqN7hpz7Vbv6ws8LHNcpT5XuPyFXzaiIfGj9/ZYrhnNhAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ne1drkYCbMVkzZF0Ch/PE/MDryR8LBeTA8pjCL/3GMIfzExSbk0pQsoPs3/1DVrm8isWkVnWchv+4fwN1BS8AA==
-length: 2015
+edSignature: NdAplFxKbc7a9ZgcV0BESF6Va5RlHHWUJp0GSjB6ZFkJIhyT/Jjim4GXVZaL80JPyWLiaIhXRk3lCF5MOgwxCQ==
+length: 2413
 -->
