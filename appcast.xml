@@ -5,34 +5,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.19</title>
-            <pubDate>Sun, 27 Dec 2026 22:58:24 -0600</pubDate>
+            <title>1.19.1</title>
+            <pubDate>Mon, 28 Dec 2026 02:49:37 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>57</sparkle:version>
-            <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.19.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The menu now shows what kind of Mac each one on your local network is, and each subnet has its own SSH choice.
+            <description sparkle:format="markdown"><![CDATA[Settings now gives the right steps for allowing full screen on every version of macOS.
 
-**Models**
-- Each Mac under Local Network (Bonjour) has its icon and model, such as **MacBook Air**. The model is left out if the Mac's name already says it
-- Intel Macs are marked **Intel**
-
-**High Performance mode**
-- The app no longer requests High Performance mode for Intel Macs, which can't use it
-- Settings shows **N/A on Intel** for those hosts. The app learns this when the Mac appears on your local network, and remembers it for saved hosts
-
-**Subnets and SSH**
-- Each subnet now has its own **SSH scan** choice in **Edit Subnets**: **Off**, **Macs only** or **All devices**. This replaces the setting for all subnets, and your subnets keep what you had chosen
-
-**Menu**
-- Hold the Option key to see the scaling, full screen and High Performance icons of each saved host, and click one to change it. While they show, clicking the host's name does nothing
-- A new line at the bottom reminds you that holding Shift opens a session in a window
+- On macOS 27.3 or later, a note appears beside the System Settings window and shows what to click there. It follows the window, and stays until you close it or quit System Settings
+- On macOS 27.0 to 27.2, the steps name the list as it appears in System Settings: **Device Control and Data Access**. On macOS 26 or earlier, it's still **Accessibility**
+- Before macOS 27.3, the button is now **Allow…**. System Settings no longer opens at the same time as the message from macOS, before the app is in the list
+- Settings notices when you have given permission, without a click on its window
+- The steps call the app **ScreenShareMenu**, as System Settings does
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.19/ScreenShareMenu-1.19.dmg" length="3118911" type="application/octet-stream" sparkle:edSignature="Ra6fnKmi7+ablrpZZtvod7j+GLiWFv9R/8LjgdfPgqN7hpz7Vbv6ws8LHNcpT5XuPyFXzaiIfGj9/ZYrhnNhAQ=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.19.1/ScreenShareMenu-1.19.1.dmg" length="3198115" type="application/octet-stream" sparkle:edSignature="3DoZ0XfnP2nlde5x+MCWs/U7ThpzDdg4jj3WR+IqcbdwK70Gh3ATzbDXdcN4dyV0i4KIHkPfJkTNXJBAup6OBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NdAplFxKbc7a9ZgcV0BESF6Va5RlHHWUJp0GSjB6ZFkJIhyT/Jjim4GXVZaL80JPyWLiaIhXRk3lCF5MOgwxCQ==
-length: 2413
+edSignature: LFjJHqXgZddoUhXYzseZb+VBqVGFbOsNXGrEFnu3miEdJw+bTGV/hKtfr4o+dlCzKUx/LYl+Wq0j5kFsXbt+Dw==
+length: 2109
 -->
