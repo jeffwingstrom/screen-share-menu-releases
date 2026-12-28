@@ -41,7 +41,7 @@ The app is a menu in the menu bar and a Settings window. The Macs and addresses 
 
 ### The menu
 
-<img src="docs/images/menu.png" width="325" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, followed by commands">
+<img src="docs/images/menu.png" width="380" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, followed by commands and two reminders">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
@@ -54,7 +54,7 @@ Click the monitor and pointer in the menu bar to open it. Click a Mac to connect
 
 ### Customizing the menu
 
-<img src="docs/images/menu-option.png" width="325" alt="The menu while the Option key is held, with a handle on each section and an Edit button on each saved host">
+<img src="docs/images/menu-option.png" width="380" alt="The menu while the Option key is held, with a handle on each section, and option icons and an Edit button on each saved host">
 
 Hold the Option key while the menu is open. Each section shows a handle, and each saved host shows **Edit** instead of the **x**.
 
@@ -64,13 +64,13 @@ Drag a section's header to move the section. This also works without the Option 
 
 ### Info boxes
 
-<img src="docs/images/info-box.png" width="649" alt="A box beside the menu that explains what Local Network (Bonjour) lists">
+<img src="docs/images/info-box.png" width="704" alt="A box beside the menu that explains what Local Network (Bonjour) lists">
 
 Click the **i** next to a section's name to read what the section looks for. Click it again to close the box.
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="412" alt="A subnet's submenu, with four Macs, another device with SSH, the time of the last scan and a Scan button">
+<img src="docs/images/subnet-menu.png" width="430" alt="A subnet's submenu, with four Macs, another device with SSH, the time of the last scan and a Scan button">
 
 Point to a subnet to see the Macs in it, each with its IP address and how long it took to answer in the last scan. **SSH** appears next to a Mac that has it turned on, and opens a session in Terminal. **Other Devices with SSH** appears only if you choose **All devices** for that subnet. The bottom row says when the subnet was last scanned, and **Scan** checks it again without closing the menu.
 
@@ -106,7 +106,7 @@ Opens when you add or edit a saved host. **High Performance**, **Scaling** and *
 
 ### The subnet editor
 
-<img src="docs/images/subnet-editor.png" width="880" alt="The Subnets sheet, with a name, range and name server for each of two subnets">
+<img src="docs/images/subnet-editor.png" width="880" alt="The Subnets sheet, with a name, range, name server and SSH scan choice for each of two subnets">
 
 Opens from **Edit Subnets** in the menu or in Settings. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu.
 
