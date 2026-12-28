@@ -70,9 +70,9 @@ Click the **i** next to a section's name to read what the section looks for. Cli
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="430" alt="A subnet's submenu, with four Macs, another device with SSH, the time of the last scan and a Scan button">
+<img src="docs/images/subnet-menu.png" width="610" alt="A subnet's submenu, with four Macs and another device with SSH. The bottom row has the time of the last scan, a choice of where to look for SSH, and a Scan button">
 
-Point to a subnet to see the Macs in it, each with its IP address and how long it took to answer in the last scan. **SSH** appears next to a Mac that has it turned on, and opens a session in Terminal. **Other Devices with SSH** appears only if you choose **All devices** for that subnet. The bottom row says when the subnet was last scanned, and **Scan** checks it again without closing the menu.
+Point to a subnet to see the Macs in it, each with its IP address and how long it took to answer in the last scan. **SSH** appears next to a Mac that has it turned on, and opens a session in Terminal. **Other Devices with SSH** appears only if you choose **All devices** for that subnet. The bottom row says when the subnet was last scanned. **SSH scan** chooses where to look for SSH, and **Scan** checks the subnet again without closing the menu.
 
 ### Settings
 
@@ -155,7 +155,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Connect with SSH.** Click **SSH** next to a Mac in a subnet's submenu. It opens in Terminal, which uses your user name on this Mac and asks for the password. To use another name, type `ssh name@address` in Terminal yourself.
 
-- Each subnet has its own **SSH scan** choice in **Edit Subnets**: **Off**, **Macs only** or **All devices**. Scan again after you change it.
+- Each subnet has its own **SSH scan** choice: **Off**, **Macs only** or **All devices**. Change it next to the **Scan** button in the subnet's menu, or in **Edit Subnets**. Then scan again.
 - **All devices** checks every address, so it also lists servers, routers and other devices, under **Other Devices with SSH**. Click its name or **SSH** to connect. They aren't included in the number of Macs in the menu.
 - Without **SSH** next to it, a Mac may have Remote Login turned off, or a firewall or the VPN may block TCP port 22. The app doesn't check other ports.
 - **SSH** means that a server answered, not that your account may sign in.
