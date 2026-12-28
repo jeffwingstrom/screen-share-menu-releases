@@ -122,10 +122,13 @@ Opens from **Edit Subnets** in the menu or in Settings. Each subnet has a name, 
 
 **Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, use the same icons in the [table in Settings](#settings), or edit the host and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under Local Network, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
 
-**Use full screen.** Choose **Settings…** and turn on **Open sessions in full screen by default**. The session switches once you have signed in. The app needs your permission to control Screen Sharing:
+**Use full screen.** Choose **Settings…** and turn on **Open sessions in full screen by default**. The session switches once you have signed in. The app needs your permission to control Screen Sharing. In System Settings it's listed as **ScreenShareMenu**, and where depends on your version of macOS:
 
-- **macOS 27.3 or later:** in System Settings > Privacy & Security > System & App Protection Override, click **+** and pick Screen Share Menu under **Recently Requested**. Click **Choose Apps**, then **+**, and add **Screen Sharing** from Applications > Utilities. Set it to **Always** and click **Done**. You don't need **Override System Protections**, which would let the app control your whole Mac.
-- **Earlier versions:** in System Settings > Privacy & Security > Accessibility, turn on Screen Share Menu. This lets it control other apps too, but it only uses Screen Sharing.
+- **macOS 27.3 or later:** click **Open System Settings…**. A note beside the System Settings window shows what to click. In Privacy & Security > System & App Protection Override, click **+** and choose ScreenShareMenu. Click **Choose Apps**, then **+**, open **Utilities**, and double-click **Screen Sharing**. Change **Ask First** to **Always** and click **Done**. macOS asks for your password or Touch ID twice. You don't need **Override System Protections**, which would let the app control your whole Mac.
+- **macOS 27.0 to 27.2:** click **Allow…**, and then **Open System Settings** in the message from macOS. In Privacy & Security > Device Control and Data Access, turn on ScreenShareMenu.
+- **macOS 26 or earlier:** do the same, but the list is called Accessibility.
+
+Before 27.3, macOS can't limit this to one app, so it says that ScreenShareMenu would like to control your Mac. The app uses it only to switch Screen Sharing to full screen. If ScreenShareMenu isn't in the list, click **+** and add it from Applications.
 
 Wait for one session to open before you connect to another Mac. The app follows only the latest connection, and uses its full screen choice for the next window to appear.
 
