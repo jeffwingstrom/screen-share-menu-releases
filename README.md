@@ -18,7 +18,7 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 
 ## Features
 
-- **Local Network (Bonjour):** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's model and icon. Click **Save** next to one to keep it in Saved Hosts.
+- **Local Network (Bonjour):** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's icon and IP address, or its model while you hold the Option key. Click **Save** next to one to keep it in Saved Hosts.
 - **Subnet Scanners:** can scan networks that you choose, such as an office network over a VPN, and list the Macs it finds.
 - **SSH:** shows which of those Macs also have SSH turned on, and opens a session in Terminal. It can look for SSH on every other device too. Choose for each subnet.
 - **Info buttons:** click the **i** next to Local Network (Bonjour) or Subnet Scanners to read what it looks for and how it works.
@@ -41,37 +41,42 @@ The app is a menu in the menu bar and a Settings window. The Macs and addresses 
 
 ### The menu
 
-<img src="docs/images/menu.png" width="318" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, followed by commands and two reminders">
+<img src="docs/images/menu.png" width="383" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, followed by commands and two reminders">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
-- **Local Network (Bonjour)** lists the computers found nearby, with an icon and the model of each Mac. It leaves out the model if the name already says it, and marks Intel Macs with **Intel**. **Save** adds one to Saved Hosts, and changes to **Saved**.
+- **Local Network (Bonjour)** lists the computers found nearby, with the icon and IP address of each Mac. **Save** adds one to Saved Hosts, and changes to **Saved**.
 - **Subnet Scanners** lists the networks you added, with their numbers, how many Macs the last scan found, and when. **Scan All** appears once you have two.
-- **Saved Hosts** lists the Macs you keep. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host after you confirm. Hold the Option key to turn each **x** into **Edit**.
+- **Saved Hosts** lists the Macs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under Local Network, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host after you confirm. Hold the Option key to turn each **x** into **Edit**.
 - **Recent Connections** opens a list of the last 10 hosts, and **Connect to Server…** asks for an address.
 - **Check for Updates…** changes to **⬆️ Update to** and a version number when a new version is found.
-- A red dot next to a Mac means that its session would open in full screen, but macOS doesn't allow that yet. **Permission needed.** then shows at the top of the menu, with an **Open System Settings…** button. See [Use full screen](#using-the-app).
 - The last two lines are reminders of what the Option and Shift keys do, with the app's version.
 
 ### Customizing the menu
 
-<img src="docs/images/menu-option.png" width="318" alt="The menu while the Option key is held, with a handle on each section, and option icons and an Edit button on each saved host">
+<img src="docs/images/menu-option.png" width="383" alt="The menu while the Option key is held, with a handle on each section, the model of each Mac, and option icons and an Edit button on each saved host">
 
-Hold the Option key while the menu is open. Each section shows a handle, and each saved host shows **Edit** instead of the **x**.
+Hold the Option key while the menu is open. Each section shows a handle, and each saved host shows **Edit** instead of the **x**. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model.
 
 Each saved host also shows the icons for its options: scaling (blue), full screen (green) and High Performance mode (orange, one for each virtual display). Click an icon to turn it on or off for that host. They are the same as the icons in the [table in Settings](#settings). While the icons show, clicking the name of a saved host does nothing, so that missing an icon doesn't open a session.
 
 Drag a section's header to move the section. This also works without the Option key, and a small handle shows when you point to a header. The commands below the sections stay in place.
 
+### When full screen needs permission
+
+<img src="docs/images/permission.png" width="463" alt="The menu with Permission needed and a red Open System Settings button at the top, and a red dot next to the Mac called Studio in two sections">
+
+A red dot next to a Mac means that its session would open in full screen, but macOS doesn't allow that yet. **Permission needed.** then shows at the top of the menu, with an **Open System Settings…** button. Both go away once you give permission. See [Use full screen](#using-the-app).
+
 ### Info boxes
 
-<img src="docs/images/info-box.png" width="629" alt="A box beside the menu that explains what the Subnet Scanners look for">
+<img src="docs/images/info-box.png" width="694" alt="A box beside the menu that explains what the Subnet Scanners look for">
 
 Click the **i** next to a section's name to read what the section looks for. Click it again to close the box.
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="539" alt="A subnet's submenu, with four Macs and another device with SSH. The bottom row has the time of the last scan, a choice of where to look for SSH, and a Scan button">
+<img src="docs/images/subnet-menu.png" width="537" alt="A subnet's submenu, with four Macs and another device with SSH. The bottom row has the time of the last scan, a choice of where to look for SSH, and a Scan button">
 
 Point to a subnet to see the Macs in it, each with its IP address and how long it took to answer in the last scan. **SSH** appears next to a Mac that has it turned on, and opens a session in Terminal. **Other Devices with SSH** appears only if you choose **All devices** for that subnet. The bottom row says when the subnet was last scanned. **SSH scan** chooses where to look for SSH, and **Scan** checks the subnet again without closing the menu.
 
@@ -117,7 +122,7 @@ Opens from **Edit Subnets** in the menu or in Settings. Each subnet has a name, 
 
 **Connect.** Choose a Mac from the menu. A saved host with a MAC address has a submenu with **Connect** and **Wake**.
 
-**Use High Performance mode.** Choose **Settings…** and turn on **Use High Performance mode by default**. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when the Mac appears under Local Network, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
+**Use High Performance mode.** Choose **Settings…** and turn on **Use High Performance mode by default**. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under Local Network, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
 
 **Use scaling.** Choose **Settings…** and turn on **Turn on scaling by default** to shrink the other Mac's screen to fit the window. It works with or without High Performance mode.
 
