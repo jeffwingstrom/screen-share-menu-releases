@@ -5,25 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.22</title>
-            <pubDate>Tue, 29 Dec 2026 02:45:52 -0600</pubDate>
+            <title>1.23</title>
+            <pubDate>Tue, 29 Dec 2026 03:15:18 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>68</sparkle:version>
-            <sparkle:shortVersionString>1.22</sparkle:shortVersionString>
+            <sparkle:version>69</sparkle:version>
+            <sparkle:shortVersionString>1.23</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The menu now shows when full screen still needs your permission, and which subnet is which.
+            <description sparkle:format="markdown"><![CDATA[The menu now shows the IP address of each Mac, and the icons of your saved hosts.
 
-- A red dot appears next to each Mac that would open in full screen, if macOS doesn't allow that yet. A row at the top of the menu has a button that opens System Settings
-- Turning on full screen with a saved host's icon in the menu no longer closes the menu and opens Settings when macOS hasn't given permission
-- Each subnet's numbers, such as 10.0.1.0/24, appear next to its name. To hide them, turn off **Show subnet numbers in the menu** in Settings
-- The Subnets sheet opens tall enough to show all of your subnets, up to 70% of the height of the screen
-- The descriptions in Settings can be selected and copied, and the lines with checkboxes are evenly spaced
+- Macs under Local Network and Saved Hosts show their IP address next to the name. Hold the Option key to see each Mac's model instead, such as Mac Studio. Intel Macs are marked
+- A saved host has the same icon and model as the Mac with its name under Local Network, even if you saved it with another address. It keeps them when that Mac is asleep or you are somewhere else
+- The app now recognizes an Intel Mac by its name too, and doesn't request High Performance mode for it, because the mode needs Apple silicon
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.22/ScreenShareMenu-1.22.dmg" length="3268158" type="application/octet-stream" sparkle:edSignature="KiymIFcTdsah0GoBpA6CWPAuVQLIL5pVagmq0nSYfQZ7VmSGU6HIpwtYPTFqbe3P/o6r/gk2JfNFLSQhG0wMBQ=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.23/ScreenShareMenu-1.23.dmg" length="3298735" type="application/octet-stream" sparkle:edSignature="qRFMUq918tRs4h33uucOHhUKu9d43p9UK/hXu40M1/2mbjGwJKCz/BszPmd9UX41830ojCLYphrkcUwDBqO9Cg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4GohtoigEP3fCSziqkn/aZgCaZ1PGktpESu/4/QkfIVwlsZWQ1Cnw4gcT7lhVcSZctC0tQCb3YTWjJOrMi/ICA==
-length: 2109
+edSignature: ObhEC7U9/8cEQGL4StetycRA/xCmR6DyPyf7Iz7MezwmrEKfLGu4FCiHc8165G6uM9DPoSAMytBmbmDzuE5rAQ==
+length: 1948
 -->
