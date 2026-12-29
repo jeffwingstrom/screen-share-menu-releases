@@ -5,23 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.24</title>
-            <pubDate>Tue, 29 Dec 2026 11:48:32 -0600</pubDate>
+            <title>1.25</title>
+            <pubDate>Tue, 29 Dec 2026 13:54:37 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>71</sparkle:version>
-            <sparkle:shortVersionString>1.24</sparkle:shortVersionString>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>1.25</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The menu no longer lists the Mac you are using, and you can drag your subnets into any order there.
+            <description sparkle:format="markdown"><![CDATA[You can now drag your saved hosts into any order in the menu.
 
-- Saved hosts and recent connections that lead to this Mac are left out of the menu, such as a host that syncs from your other Macs. They stay in the table in Settings. To show them in the menu again, turn off **Hide this Mac in the menu** in Settings
-- An address with a port other than 5900 stays in the menu, because it can be a tunnel to another Mac
-- Drag a subnet up or down in the menu to move it. Before, this worked only in **Edit Subnets…**. If you sync with iCloud, your other Macs get the same order
+- Drag a saved host up or down in the menu to move it, the same way as a subnet. Settings shows the same order. Hosts stay sorted by name until you move one, and after that a new host goes last
+- If you sync with iCloud, your other Macs get the same order. They need version 1.25 to show it
+- The menu now says next to **Local Network (Bonjour)** and **Saved Hosts** what the Option and Shift keys do there. To hide this, turn off **Show keyboard hints in section headers** in Settings. The two reminders at the bottom of the menu are gone, and the version stays
+- The titles of the menu's sections are a little brighter
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.24/ScreenShareMenu-1.24.dmg" length="3318361" type="application/octet-stream" sparkle:edSignature="dkqrA60pIETMs2OlLqx3vRrVKKBFmYww7hxPoBWWIdah7XzYlyKFs7IA3KzOLpJ/PfHbVznqrG2HgMBvzVKiDw=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.25/ScreenShareMenu-1.25.dmg" length="3341946" type="application/octet-stream" sparkle:edSignature="LS/Z7wMmPUiWSN0+0tN9rpkwHuUjEmMPNaH3tXTgflUs2yYmDbZ9Lklykq0N7J4PCfGCRiqAJof2yZOalbIeBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oK7kwQr/8rPdNyMrp5dOGUki7vYjmPkJ93VIrrWWrdyud3ziBJg1iNgQpswICDiwvYKmVvN3VgbhEFmRVzc0AA==
-length: 1964
+edSignature: iqhGQsh8MeBFK3mgn3rFePRGoqDtavg5cRGVpeR7Kw1aqg+y2LoKceIHZqJJYXkR0RWzhjBxBgUwLjm2t/FPAw==
+length: 2033
 -->
