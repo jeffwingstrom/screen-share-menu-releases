@@ -60,7 +60,7 @@ Hold the Option key while the menu is open. Each section, subnet and saved host 
 
 Each saved host also shows the icons for its options: scaling (blue), full screen (green) and High Performance mode (orange, one for each virtual display). Click an icon to turn it on or off for that host. They are the same as the icons in the [table in Settings](#settings). While the icons show, clicking the name of a saved host does nothing, so that missing an icon doesn't open a session.
 
-Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. This also works without the Option key, and a small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place.
+Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. This also works without the Option key, and a small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place. To hide a section, see [Hide a section of the menu](#using-the-app).
 
 ### When full screen needs permission
 
@@ -102,7 +102,7 @@ To change the table:
 - Double-click the border to fit the column to its contents.
 - Hold the Option key and double-click any border to fit every column.
 
-Below the table are the defaults for new connections, the subnets to scan, and the settings for the app itself, including **Menu order**. You can select the gray descriptions and copy them.
+Below the table are the defaults for new connections, the subnets to scan, and the settings for the app itself, including **Menu order**. **Show Saved Hosts** and **Show Subnet Scanners** choose whether the menu has those sections. You can select the gray descriptions and copy them.
 
 ### The host editor
 
@@ -168,6 +168,8 @@ Wait for one session to open before you connect to another Mac. The app follows 
 - **SSH** means that a server answered, not that your account may sign in.
 
 **Edit a host.** Hold the Option key while the menu is open. The **x** next to each saved host turns into **Edit**, which opens that host in Settings.
+
+**Hide a section of the menu.** Choose **Settings…** and turn off **Show Saved Hosts** or **Show Subnet Scanners**. Nothing is deleted, and your saved hosts still keep their own options when you connect from another section. Command-R doesn't scan while **Subnet Scanners** is hidden. Local Network always shows. Each Mac has its own choice, even with iCloud sync.
 
 **Hide the keyboard hints.** Choose **Settings…** and turn off **Show keyboard hints in section headers**. The Option and Shift keys still work, and the menu can be narrower.
 
