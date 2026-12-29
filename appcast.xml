@@ -5,24 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.25</title>
-            <pubDate>Tue, 29 Dec 2026 13:54:37 -0600</pubDate>
+            <title>1.26</title>
+            <pubDate>Tue, 29 Dec 2026 14:36:00 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>73</sparkle:version>
-            <sparkle:shortVersionString>1.25</sparkle:shortVersionString>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>1.26</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now drag your saved hosts into any order in the menu.
+            <description sparkle:format="markdown"><![CDATA[You can now hide the Saved Hosts and Subnet Scanners sections of the menu.
 
-- Drag a saved host up or down in the menu to move it, the same way as a subnet. Settings shows the same order. Hosts stay sorted by name until you move one, and after that a new host goes last
-- If you sync with iCloud, your other Macs get the same order. They need version 1.25 to show it
-- The menu now says next to **Local Network (Bonjour)** and **Saved Hosts** what the Option and Shift keys do there. To hide this, turn off **Show keyboard hints in section headers** in Settings. The two reminders at the bottom of the menu are gone, and the version stays
-- The titles of the menu's sections are a little brighter
+- Turn off **Show Saved Hosts** or **Show Subnet Scanners** in Settings to leave that section out of the menu. Both are on to begin with. Nothing is deleted, and each Mac has its own choice
+- A line now separates the sections of the menu, and the line above the version is gone
+- The info box for **Local Network (Bonjour)** now says that saving a Mac lets you choose its connection options
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.25/ScreenShareMenu-1.25.dmg" length="3341946" type="application/octet-stream" sparkle:edSignature="LS/Z7wMmPUiWSN0+0tN9rpkwHuUjEmMPNaH3tXTgflUs2yYmDbZ9Lklykq0N7J4PCfGCRiqAJof2yZOalbIeBw=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.26/ScreenShareMenu-1.26.dmg" length="3347894" type="application/octet-stream" sparkle:edSignature="c/fEcRNwuXnRzqBfHYdnLSWxwG81D1wBiyZZnKRJy2+cs1Dc1QxYJAktiIbpzEvn9uJIDo4/g+zwyHpx361/DA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iqhGQsh8MeBFK3mgn3rFePRGoqDtavg5cRGVpeR7Kw1aqg+y2LoKceIHZqJJYXkR0RWzhjBxBgUwLjm2t/FPAw==
-length: 2033
+edSignature: MmSu/eYFb8sdPKschRxUTBhzaEkZ7JMemfj/98mpou14xFj9UqHn8IJs4677NaRkJy4ff3kDVwexQPtQKNqbAA==
+length: 1816
 -->
