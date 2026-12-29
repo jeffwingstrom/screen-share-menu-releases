@@ -27,7 +27,7 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 - **High Performance mode:** can request Screen Sharing's High Performance mode, with one or two virtual displays. Set a default, then choose differently for any saved host.
 - **Scaling:** can turn on Screen Sharing's scaling when you connect, as a default or for one saved host.
 - **Full screen:** can switch new sessions to full screen, as a default or for one saved host. Hold Shift to skip it once.
-- **Menu order:** drag the sections of the menu into the order you like.
+- **Menu order:** drag the sections of the menu, and the subnets, into the order you like.
 - **Recent Connections:** keeps the last 10 hosts you opened. Click the **x** next to one to remove it, or choose **Clear All History**.
 - **Connect to Server…:** connects to an address you type, with an optional port.
 - **Open at Login:** can start the app when you log in.
@@ -54,13 +54,13 @@ Click the monitor and pointer in the menu bar to open it. Click a Mac to connect
 
 ### Customizing the menu
 
-<img src="docs/images/menu-option.png" width="383" alt="The menu while the Option key is held, with a handle on each section, the model of each Mac, and option icons and an Edit button on each saved host">
+<img src="docs/images/menu-option.png" width="383" alt="The menu while the Option key is held, with a handle on each section and subnet, the model of each Mac, and option icons and an Edit button on each saved host">
 
-Hold the Option key while the menu is open. Each section shows a handle, and each saved host shows **Edit** instead of the **x**. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model.
+Hold the Option key while the menu is open. Each section and subnet shows a handle, and each saved host shows **Edit** instead of the **x**. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model.
 
 Each saved host also shows the icons for its options: scaling (blue), full screen (green) and High Performance mode (orange, one for each virtual display). Click an icon to turn it on or off for that host. They are the same as the icons in the [table in Settings](#settings). While the icons show, clicking the name of a saved host does nothing, so that missing an icon doesn't open a session.
 
-Drag a section's header to move the section. This also works without the Option key, and a small handle shows when you point to a header. The commands below the sections stay in place.
+Drag a section's header to move the section. Drag a subnet to move it among the others. This also works without the Option key, and a small handle shows when you point to a header or a subnet. The commands below the sections stay in place.
 
 ### When full screen needs permission
 
@@ -114,7 +114,7 @@ Opens when you add or edit a saved host. **High Performance**, **Scaling** and *
 
 <img src="docs/images/subnet-editor.png" width="590" alt="The Subnets sheet, with a name, range, name server and SSH scan choice for each of two subnets">
 
-Opens from **Edit Subnets** in the menu or in Settings. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu. The sheet opens tall enough to show all of your subnets, up to 70% of the height of the screen.
+Opens from **Edit Subnets…** in the menu or in Settings. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu. The sheet opens tall enough to show all of your subnets, up to 70% of the height of the screen.
 
 ## Using the app
 
@@ -144,14 +144,14 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Add a host.** Click **Save** next to a discovered Mac, or choose **Settings…**, then **Add…**. MAC addresses can be entered as `AA:BB:CC:DD:EE:FF`, `AA-BB-CC-DD-EE-FF`, `AABB.CCDD.EEFF` or `AABBCCDDEEFF`.
 
-**Find Macs on other networks.** Choose **Add Subnet…** in the menu, which is called **Edit Subnets** once you have one, and add a name and a range such as `10.0.1.0/24`. Each range must use private addresses and can be `/22` at the largest, which is 1,022 addresses.
+**Find Macs on other networks.** Choose **Add Subnet…** in the menu, which is called **Edit Subnets…** once you have one, and add a name and a range such as `10.0.1.0/24`. Each range must use private addresses and can be `/22` at the largest, which is 1,022 addresses.
 
 - Scans run only when you ask. Click **Scan** in a subnet's submenu, or **Scan All** next to **Subnet Scanners** in the main menu, which appears once you have two subnets. The buttons leave the menu open so you can watch the results arrive. Command-R also scans all subnets, and closes the menu.
 - The menu shows how many Macs the last scan of each subnet found, and when. The app remembers these results after you quit. A Mac on the list may have gone to sleep or changed its address since then, so scan again if you can't connect.
 - Each subnet's range is shown next to its name. To hide the ranges, turn off **Show subnet numbers in the menu** in Settings.
-- To change the order of the subnets, drag them in **Edit Subnets**, which is also in Settings.
+- To change the order of the subnets, drag them up or down in the menu. You can also drag them in **Edit Subnets…**, which is also in Settings.
 - The app scans only through a VPN, or on a network this Mac is directly connected to. Otherwise it could contact strangers' devices on a network that uses the same addresses. If a range is larger than the network this Mac is on, the app scans only this Mac's part of it.
-- Macs show their DNS name if they have one, or else their IP address. If your usual DNS server has no full name for a Mac on your own network, the app asks the Mac itself. Otherwise, it asks the subnet's first address, which is normally the router. If names come from somewhere else, enter that server's address under **Name server** in **Edit Subnets**.
+- Macs show their DNS name if they have one, or else their IP address. If your usual DNS server has no full name for a Mac on your own network, the app asks the Mac itself. Otherwise, it asks the subnet's first address, which is normally the router. If names come from somewhere else, enter that server's address under **Name server** in **Edit Subnets…**.
 - Each Mac's IP address is shown next to its name, with how long it took to answer in the last scan.
 - A Mac with several addresses, such as Ethernet and Wi-Fi, is listed once for each. To see only the one that answered fastest, turn on **Show each Mac only once in scan results** in Settings. The app recognizes the same Mac by its full name, so addresses without one are always listed.
 - A Mac you saved is listed under the name you gave it. If you saved it with only its address as the name, its subnet lists the name found on the network instead.
@@ -162,7 +162,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Connect with SSH.** Click **SSH** next to a Mac in a subnet's submenu. It opens in Terminal, which uses your user name on this Mac and asks for the password. To use another name, type `ssh name@address` in Terminal yourself.
 
-- Each subnet has its own **SSH scan** choice: **Off**, **Macs only** or **All devices**. Change it next to the **Scan** button in the subnet's menu, or in **Edit Subnets**. Then scan again.
+- Each subnet has its own **SSH scan** choice: **Off**, **Macs only** or **All devices**. Change it next to the **Scan** button in the subnet's menu, or in **Edit Subnets…**. Then scan again.
 - **All devices** checks every address, so it also lists servers, routers and other devices, under **Other Devices with SSH**. Click its name or **SSH** to connect. They aren't included in the number of Macs in the menu.
 - Without **SSH** next to it, a Mac may have Remote Login turned off, or a firewall or the VPN may block TCP port 22. The app doesn't check other ports.
 - **SSH** means that a server answered, not that your account may sign in.
@@ -172,6 +172,8 @@ Wait for one session to open before you connect to another Mac. The app follows 
 **Move a section of the menu.** Drag its header up or down. You can also pick an order under **Menu order** in Settings, which works without a mouse or trackpad.
 
 **Delete a host.** Click the **x** next to a saved host in the menu, then click **confirm?**. Closing the menu instead keeps the host. You can also delete it in Settings.
+
+**Hide this Mac.** The menu leaves out saved hosts and recent connections that lead to the Mac you are using, such as one that syncs from your other Macs. They stay in the table in Settings. To show them in the menu too, turn off **Hide this Mac in the menu** in Settings. The app recognizes this Mac by its own IP addresses and `127.0.0.1`. An address with a port other than 5900 always stays, because it can be a tunnel to another Mac.
 
 **Start over.** Choose **Reset All Settings** and confirm to remove every saved host and subnet, and the subnets' scan results. Your other settings, the menu order and recent connections stay as they are.
 
@@ -203,7 +205,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 | No Macs are found | Screen Sharing is turned on for the other Mac, both Macs are on the same network, and local network access is allowed. |
 | A subnet says "Not Connected to This Network" | For another network, the VPN is connected and carries traffic for that range. For your own network, the range includes this Mac's IP address. |
 | A Mac is missing from a subnet | It is awake with Screen Sharing on, its address is in the range, and the VPN allows TCP port 5900. |
-| Macs in a subnet show only addresses | The router or name server knows their names, and the VPN allows DNS (UDP port 53) to it. If the router isn't the subnet's first address, enter it under **Name server** in **Edit Subnets**. |
+| Macs in a subnet show only addresses | The router or name server knows their names, and the VPN allows DNS (UDP port 53) to it. If the router isn't the subnet's first address, enter it under **Name server** in **Edit Subnets…**. |
 | Wake does nothing | The MAC address belongs to the network connection the Mac is using, and both Macs are on the same local network. The packet is a broadcast, so routers normally don't forward it. "Packet sent" means it left this Mac, not that the other Mac woke up. |
 | High Performance isn't used | Both Macs have Apple silicon and macOS 14 or later, and the other Mac has no other High Performance session open. Each Mac allows only one at a time. |
 | Sessions don't open in full screen | Full screen is on by default or for that saved host, and the menu doesn't say **Permission needed.** The switch happens only if you sign in within two minutes. |
