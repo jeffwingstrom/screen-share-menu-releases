@@ -5,23 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.26</title>
-            <pubDate>Tue, 29 Dec 2026 14:36:00 -0600</pubDate>
+            <title>1.27</title>
+            <pubDate>Wed, 30 Dec 2026 02:42:50 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>74</sparkle:version>
-            <sparkle:shortVersionString>1.26</sparkle:shortVersionString>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>1.27</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now hide the Saved Hosts and Subnet Scanners sections of the menu.
+            <description sparkle:format="markdown"><![CDATA[The menu is narrower, and the Shift key now shows each Mac's model.
 
-- Turn off **Show Saved Hosts** or **Show Subnet Scanners** in Settings to leave that section out of the menu. Both are on to begin with. Nothing is deleted, and each Mac has its own choice
-- A line now separates the sections of the menu, and the line above the version is gone
-- The info box for **Local Network (Bonjour)** now says that saving a Mac lets you choose its connection options
+- Hold Shift while the menu is open to see each Mac's model instead of its IP address. The Option key did this before. Shift still opens a session in a window instead of full screen, and Option still shows the handles, **Edit** and the connection options
+- The reminders of what these keys do are now one short line at the top of the menu, instead of two longer ones next to the section titles. To hide it, turn off **Show keyboard hints in the menu** in Settings
+- **Reset All Settings** is now the last item in the menu, below **Quit Screen Share Menu**, with the app's version next to it
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.26/ScreenShareMenu-1.26.dmg" length="3347894" type="application/octet-stream" sparkle:edSignature="c/fEcRNwuXnRzqBfHYdnLSWxwG81D1wBiyZZnKRJy2+cs1Dc1QxYJAktiIbpzEvn9uJIDo4/g+zwyHpx361/DA=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.27/ScreenShareMenu-1.27.dmg" length="3358168" type="application/octet-stream" sparkle:edSignature="vBYAsX9k3KC2yqQmkCmFGNdM4JA+agJ00xjtOugPaEcfiVKbdMN6iMyBCLapX2iEIUoTMxfb+bMXmHAnhRjcCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MmSu/eYFb8sdPKschRxUTBhzaEkZ7JMemfj/98mpou14xFj9UqHn8IJs4677NaRkJy4ff3kDVwexQPtQKNqbAA==
-length: 1816
+edSignature: imFdVXLkIaT3GHwoXmypenzPwe3ubTTgpXFLVy7Qccytwz2EcJgOxK7fp+Lcgfk4Phigik4Ere42SKXQnywqBw==
+length: 2009
 -->
