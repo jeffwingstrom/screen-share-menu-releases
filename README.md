@@ -41,7 +41,7 @@ The app is a menu in the menu bar and a Settings window. The Macs and addresses 
 
 ### The menu
 
-<img src="docs/images/menu.png" width="400" alt="The menu, with a reminder of two keys at the top, sections for Local Network, Subnet Scanners and Saved Hosts, and then commands and the app's version">
+<img src="docs/images/menu.png" width="400" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, a reminder of two keys next to Saved Hosts, and then commands and the app's version">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
@@ -50,8 +50,8 @@ Click the monitor and pointer in the menu bar to open it. Click a Mac to connect
 - **Saved Hosts** lists the Macs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under Local Network, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host after you confirm. Hold the Option key to turn each **x** into **Edit**.
 - **Recent Connections** opens a list of the last 10 hosts, and **Connect to Server…** asks for an address.
 - **Check for Updates…** changes to **⬆️ Update to** and a version number when a new version is found.
-- The gray text at the top is a reminder of two keys. Hold Option (⌥) to edit, and Shift to see each Mac's model and [open sessions in a window](#using-the-app). To hide it, turn off **Show keyboard hints in the menu** in Settings.
-- **Reset All Settings** is the last command, with the app's version next to it.
+- The gray text next to **Saved Hosts** is a reminder of two keys. Hold Option (⌥) to edit, and Shift to see each Mac's model and [open sessions in a window](#using-the-app). To hide it, turn off **Show keyboard hints in the menu** in Settings.
+- **Reset All Settings** is the last command. The app's version next to it is a link to the [app's page on GitHub](https://github.com/jeffwingstrom/screen-share-menu-releases).
 
 ### Customizing the menu
 
