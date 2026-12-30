@@ -5,21 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.27.1</title>
-            <pubDate>Wed, 30 Dec 2026 15:50:45 -0600</pubDate>
+            <title>1.28</title>
+            <pubDate>Wed, 30 Dec 2026 17:25:22 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>76</sparkle:version>
-            <sparkle:shortVersionString>1.27.1</sparkle:shortVersionString>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>1.28</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The Settings window now stays in front when you open the menu.
+            <description sparkle:format="markdown"><![CDATA[The key hints move to **Saved Hosts**, and the version in the menu is now a link.
 
-- Clicking the menu bar icon while you were using Settings could leave the Settings window behind other apps' windows. macOS brings the app you used before to the front when you click the menu bar. Screen Share Menu now puts Settings back in front as the menu opens
+- The reminder of what the Option and Shift keys do is now next to **Saved Hosts**, instead of in a row of its own at the top of the menu. To hide it, turn off **Show keyboard hints in the menu** in Settings
+- Click the version at the bottom of the menu to open the app's page on GitHub, with every release and its notes
+- In a subnet's submenu, the **Scan** button no longer lights up while the pointer is over the **SSH scan** choices or elsewhere in that row. The red **Open System Settings…** button, shown while full screen needs permission, had the same problem
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.27.1/ScreenShareMenu-1.27.1.dmg" length="3362268" type="application/octet-stream" sparkle:edSignature="JNlsQ9dfG7PEyzX0EGiIITBPnRm7F2psdKm254PBmTtvRtDGXtPUVZfGRdNdGJNQ9durM2bBXcsKXrqdeCkUCg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.28/ScreenShareMenu-1.28.dmg" length="3367639" type="application/octet-stream" sparkle:edSignature="d6bMgOy11wefu87asaTPn2DNxpRehUO0lutJR+jhqnQ4UEhOfCg0Hb8no/25TZyM6cUaJHk2FvG9/YwtPO1NDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Iv5SVBtKbetXQyiMbe7y9/r8P/998N3+owbp7qyD5p5S4oDj1O/PZkxqZhDO+FyCnZd3d/DxefymBtUdmSkYBA==
-length: 1687
+edSignature: +mlZs5ZpyQeWgHfZZ25tLCD+kmz4VsKFiSJf7Ff6ibxNLKAqyXW2HYhofIUypokcO3XBBjYsoZTQV2xIeRy9Cw==
+length: 2002
 -->
