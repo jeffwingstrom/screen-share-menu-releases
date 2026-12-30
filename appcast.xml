@@ -5,23 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.27</title>
-            <pubDate>Wed, 30 Dec 2026 02:42:50 -0600</pubDate>
+            <title>1.27.1</title>
+            <pubDate>Wed, 30 Dec 2026 15:50:45 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>75</sparkle:version>
-            <sparkle:shortVersionString>1.27</sparkle:shortVersionString>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>1.27.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The menu is narrower, and the Shift key now shows each Mac's model.
+            <description sparkle:format="markdown"><![CDATA[The Settings window now stays in front when you open the menu.
 
-- Hold Shift while the menu is open to see each Mac's model instead of its IP address. The Option key did this before. Shift still opens a session in a window instead of full screen, and Option still shows the handles, **Edit** and the connection options
-- The reminders of what these keys do are now one short line at the top of the menu, instead of two longer ones next to the section titles. To hide it, turn off **Show keyboard hints in the menu** in Settings
-- **Reset All Settings** is now the last item in the menu, below **Quit Screen Share Menu**, with the app's version next to it
+- Clicking the menu bar icon while you were using Settings could leave the Settings window behind other apps' windows. macOS brings the app you used before to the front when you click the menu bar. Screen Share Menu now puts Settings back in front as the menu opens
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.27/ScreenShareMenu-1.27.dmg" length="3358168" type="application/octet-stream" sparkle:edSignature="vBYAsX9k3KC2yqQmkCmFGNdM4JA+agJ00xjtOugPaEcfiVKbdMN6iMyBCLapX2iEIUoTMxfb+bMXmHAnhRjcCQ=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.27.1/ScreenShareMenu-1.27.1.dmg" length="3362268" type="application/octet-stream" sparkle:edSignature="JNlsQ9dfG7PEyzX0EGiIITBPnRm7F2psdKm254PBmTtvRtDGXtPUVZfGRdNdGJNQ9durM2bBXcsKXrqdeCkUCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: imFdVXLkIaT3GHwoXmypenzPwe3ubTTgpXFLVy7Qccytwz2EcJgOxK7fp+Lcgfk4Phigik4Ere42SKXQnywqBw==
-length: 2009
+edSignature: Iv5SVBtKbetXQyiMbe7y9/r8P/998N3+owbp7qyD5p5S4oDj1O/PZkxqZhDO+FyCnZd3d/DxefymBtUdmSkYBA==
+length: 1687
 -->
