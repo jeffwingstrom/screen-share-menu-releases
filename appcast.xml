@@ -5,23 +5,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.28</title>
-            <pubDate>Wed, 30 Dec 2026 17:25:22 -0600</pubDate>
+            <title>1.29</title>
+            <pubDate>Wed, 30 Dec 2026 22:03:14 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>78</sparkle:version>
-            <sparkle:shortVersionString>1.28</sparkle:shortVersionString>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>1.29</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The key hints move to **Saved Hosts**, and the version in the menu is now a link.
+            <description sparkle:format="markdown"><![CDATA[The settings are now in the menu. Hold the Option key (⌥) to see them.
 
-- The reminder of what the Option and Shift keys do is now next to **Saved Hosts**, instead of in a row of its own at the top of the menu. To hide it, turn off **Show keyboard hints in the menu** in Settings
-- Click the version at the bottom of the menu to open the app's page on GitHub, with every release and its notes
-- In a subnet's submenu, the **Scan** button no longer lights up while the pointer is over the **SSH scan** choices or elsewhere in that row. The red **Open System Settings…** button, shown while full screen needs permission, had the same problem
+- **Settings:** while you hold ⌥, on/off settings such as **Hide This Mac** and **Open at Login** show near the bottom of the menu. The menu stays open when you click one
+- **Sticky Option Key:** turn this on to keep the settings in the menu after you press and release ⌥. Press it again to hide them
+- **Defaults:** **Default for Every Mac**, under Saved Hosts, has the same icons as each host, for scaling, full screen and High Performance
+- **Sections:** click the eye next to a section to hide or show it. Local Network can be hidden now too. If you hide all three, **Settings…** shows in the menu
+- **Subnet Scanners:** a green dot means that this Mac is connected to the subnet. Otherwise the dot is only an outline
+- **IP addresses:** **Show IP Address** hides or shows them, separately for Local Network, Saved Hosts and the Macs that scans find
+- **Add Host…** is in the menu, under Saved Hosts. Hold Shift to change **Edit Subnets…** to **Add Subnet…**, which starts a new subnet right away
+- You now edit hosts and subnets in windows of their own
+- All three section headers say what the ⌥ and Shift keys do. To hide one of these hints, hold ⌥ and click its x
+- The larger drag handles no longer show while you hold ⌥. Point to something you can drag to see its small handle
+- The menu bar icon is in color unless you chose otherwise. To change it, hold ⌥ and click **Color Menu Bar Icon**
+- A new version is marked with 🟢
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.28/ScreenShareMenu-1.28.dmg" length="3367639" type="application/octet-stream" sparkle:edSignature="d6bMgOy11wefu87asaTPn2DNxpRehUO0lutJR+jhqnQ4UEhOfCg0Hb8no/25TZyM6cUaJHk2FvG9/YwtPO1NDg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.29/ScreenShareMenu-1.29.dmg" length="3440654" type="application/octet-stream" sparkle:edSignature="0VlF3jKd4GdmY+BCmbpnvBpBVKld2e3/bPpGv6aktV4gPoE+HcCSu7XOFOJJFFdwOkyElIJm0P92wqQazSKJCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +mlZs5ZpyQeWgHfZZ25tLCD+kmz4VsKFiSJf7Ff6ibxNLKAqyXW2HYhofIUypokcO3XBBjYsoZTQV2xIeRy9Cw==
-length: 2002
+edSignature: J0+7WUKvlJFMzfBUgZQzVXH8rmjbjwvDmymDyx0qGWasY38WohifJJ0sZbsrZrv1kmt8RcKUW77WIfbuJ7GuAw==
+length: 2880
 -->
