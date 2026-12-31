@@ -19,7 +19,7 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 ## Features
 
 - **Local Network (Bonjour):** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's icon and IP address, or its model while you hold the Shift key. Click **Save** next to one to keep it in Saved Hosts.
-- **Subnet Scanners:** can scan networks that you choose, such as an office network over a VPN, and list the Macs it finds.
+- **Subnet Scanners:** can scan networks that you choose, such as an office network over a VPN, and list the Macs it finds. A green dot means that this Mac is connected to the network.
 - **SSH:** shows which of those Macs also have SSH turned on, and opens a session in Terminal. It can look for SSH on every other device too. Choose for each subnet.
 - **Info buttons:** click the **i** next to Local Network (Bonjour) or Subnet Scanners to read what it looks for and how it works.
 - **Saved Hosts:** keeps hosts you add by name, address and port. The port defaults to 5900.
@@ -27,47 +27,76 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 - **High Performance mode:** can request Screen Sharing's High Performance mode, with one or two virtual displays. Set a default, then choose differently for any saved host.
 - **Scaling:** can turn on Screen Sharing's scaling when you connect, as a default or for one saved host.
 - **Full screen:** can switch new sessions to full screen, as a default or for one saved host. Hold Shift to skip it once.
+- **Settings in the menu:** hold the Option key to see them. You can also hide sections of the menu that you don't use.
 - **Menu order:** drag the sections of the menu, the subnets and the saved hosts into the order you like.
 - **Recent Connections:** keeps the last 10 hosts you opened. Click the **x** next to one to remove it, or choose **Clear All History**.
 - **Connect to Server…:** connects to an address you type, with an optional port.
 - **Open at Login:** can start the app when you log in.
 - **Updates:** checks for a new version once a day, and offers it in the menu.
 - **iCloud:** can keep your saved hosts, subnets and connection defaults the same on all your Macs.
-- **Color icon:** can show the app icon in color in the menu bar instead of the one-color version.
+- **Menu bar icon:** in color, or in one color like the icons from Apple.
 
 ## The interface
 
-The app is a menu in the menu bar and a Settings window. The Macs and addresses in these pictures are made up.
+The app is a menu in the menu bar. Its settings show in the menu while you hold the Option key. The Macs and addresses in these pictures are made up.
 
 ### The menu
 
-<img src="docs/images/menu.png" width="400" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, a reminder of two keys next to Saved Hosts, and then commands and the app's version">
+<img src="docs/images/menu.png" width="410" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, a reminder of two keys next to the name of each, and then commands and the app's version">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
 - **Local Network (Bonjour)** lists the computers found nearby, with the icon and IP address of each Mac. **Save** adds one to Saved Hosts, and changes to **Saved**.
-- **Subnet Scanners** lists the networks you added, with their numbers, how many Macs the last scan found, and when. **Scan All** appears once you have two.
-- **Saved Hosts** lists the Macs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under Local Network, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host after you confirm. Hold the Option key to turn each **x** into **Edit**.
+- **Subnet Scanners** lists the networks you added, with their numbers, how many Macs the last scan found, and when. The dot is green while this Mac is connected to the network, directly or over a VPN. Otherwise it is only an outline. **Scan All** appears once you have two.
+- **Saved Hosts** lists the Macs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under Local Network, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host after you confirm. Hold the Option key to turn each **x** into **Edit**. **Add Host…** opens the [host editor](#the-host-editor).
 - **Recent Connections** opens a list of the last 10 hosts, and **Connect to Server…** asks for an address.
-- **Check for Updates…** changes to **⬆️ Update to** and a version number when a new version is found.
-- The gray text next to **Saved Hosts** is a reminder of two keys. Hold Option (⌥) to edit, and Shift to see each Mac's model and [open sessions in a window](#using-the-app). To hide it, turn off **Show keyboard hints in the menu** in Settings.
+- **Check for Updates…** changes to **🟢 Update to** and a version number when a new version is found.
+- The gray text next to the name of each section is a reminder of two keys. Hold Option (⌥) to [change settings](#changing-settings), and Shift to see each Mac's model and [open sessions in a window](#using-the-app). You can [hide it](#using-the-app).
 - **Reset All Settings** is the last command. The app's version next to it is a link to the [app's page on GitHub](https://github.com/jeffwingstrom/screen-share-menu-releases).
 
-### Customizing the menu
+### Changing settings
 
-<img src="docs/images/menu-option.png" width="400" alt="The menu while the Option key is held, with a handle on each section, subnet and saved host, and option icons and an Edit button on each saved host">
+<img src="docs/images/menu-option.png" width="410" alt="The menu while the Option key is held, with an eye next to the name of each section, option icons and an Edit button on each saved host, and settings with checkmarks">
 
-Hold the Option key while the menu is open. Each section, subnet and saved host shows a handle, and each saved host shows **Edit** instead of the **x**.
+Hold the Option key while the menu is open. The settings appear, and the menu stays open when you click one. To keep them there without holding the key, turn on **Sticky Option Key**. Then press Option once to show the settings, and again to hide them. The menu always opens without them.
 
-Each saved host also shows the icons for its options: scaling (blue), full screen (green) and High Performance mode (orange, one for each virtual display). Click an icon to turn it on or off for that host. They are the same as the icons in the [table in Settings](#settings). While the icons show, clicking the name of a saved host does nothing, so that missing an icon doesn't open a session.
+In the sections:
 
-Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. This also works without the Option key, and a small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place. To hide a section, see [Hide a section of the menu](#using-the-app).
+- **The eye** hides a section or shows it again. While it is hidden, only its name shows, and only while you hold Option.
+- **The x** next to the reminder of the two keys hides it for that section.
+- **Show IP Address** shows the addresses in Local Network, for the Macs that scans find, or in Saved Hosts. Each has its own setting.
+- **Show Subnet Numbers** shows each subnet's range next to its name.
+- **Show Each Mac Only Once** lists only the fastest address of a Mac that has several.
+- **Default for Every Mac** sets what new connections use, with the same icons as the hosts below it.
+
+Each saved host shows **Edit** instead of the **x**, and the icons for its options. Click an icon to turn it on or off for that host:
+
+| Icon | Color | Meaning |
+| --- | --- | --- |
+| **Scaling** | Blue | The other Mac's screen shrinks to fit the window |
+| **Full screen** | Green | The session switches to full screen |
+| **High Performance** | Orange | High Performance mode is requested. The first icon turns it on and off, and the second one adds a second virtual display. **N/A** means that the host is an Intel Mac, which can't use this mode |
+
+An icon is gray while its option is off. Clicking it sets that option for the one host, so it no longer follows the default. To follow the default again, click **Edit** and choose **Use default**. While the icons show, clicking the name of a saved host does nothing, so that missing an icon doesn't open a session.
+
+Below the sections:
+
+- **Hide This Mac** leaves out the Mac you are using. See [Hide this Mac](#using-the-app).
+- **Keyboard Hints** shows the reminder of the two keys next to every section.
+- **Color Menu Bar Icon** changes the icon in the menu bar.
+- **Sticky Option Key**, **Open at Login** and **Sync with iCloud** are on or off. A line below **Open at Login** or **Sync with iCloud** says if there is a problem.
+- **Check for Updates Daily** looks for a new version once a day.
+- **Settings…** opens the [Settings window](#the-settings-window).
+
+### Changing the order
+
+Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. A small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place.
 
 ### Seeing each Mac's model
 
-<img src="docs/images/menu-shift.png" width="400" alt="The menu while the Shift key is held, with the model of each Mac instead of its IP address, and the words in a window next to Studio">
+<img src="docs/images/menu-shift.png" width="410" alt="The menu while the Shift key is held, with the model of each Mac instead of its IP address, and the words in a window next to Studio">
 
-Hold the Shift key while the menu is open. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model.
+Hold the Shift key while the menu is open. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model. **Edit Subnets…** changes to **Add Subnet…**, which opens the subnet editor with a new subnet ready for its name.
 
 Shift also keeps a session out of full screen, so a Mac that would open in full screen says **in a window**. See [Skip full screen once](#using-the-app).
 
@@ -79,7 +108,7 @@ A red dot next to a Mac means that its session would open in full screen, but ma
 
 ### Info boxes
 
-<img src="docs/images/info-box.png" width="711" alt="A box beside the menu that explains what the Subnet Scanners look for">
+<img src="docs/images/info-box.png" width="721" alt="A box beside the menu that explains what the Subnet Scanners look for, and what the green dot means">
 
 Click the **i** next to a section's name to read what the section looks for. Click it again to close the box.
 
@@ -89,21 +118,29 @@ Click the **i** next to a section's name to read what the section looks for. Cli
 
 Point to a subnet to see the Macs in it, each with its IP address and how long it took to answer in the last scan. **SSH** appears next to a Mac that has it turned on, and opens a session in Terminal. **Other Devices with SSH** appears only if you choose **All devices** for that subnet. The bottom row says when the subnet was last scanned. **SSH scan** chooses where to look for SSH, and **Scan** checks the subnet again without closing the menu.
 
-### Settings
+### The host editor
+
+<img src="docs/images/host-editor.png" width="440" alt="The Edit Host window, with the host's name, address, port, options and MAC address">
+
+Opens from **Add Host…**, or from **Edit** next to a saved host while you hold Option. **High Performance**, **Scaling** and **Full Screen** follow the defaults unless you choose something else here. Leave the MAC address empty if you don't need to wake the Mac.
+
+### The subnet editor
+
+<img src="docs/images/subnet-editor.png" width="590" alt="The Edit Subnets window, with a name, range, name server and SSH scan choice for each of two subnets">
+
+Opens from **Edit Subnets…** in the menu. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu. The window opens tall enough to show all of your subnets, up to 70% of the height of the screen.
+
+### The Settings window
 
 <img src="docs/images/settings.png" width="590" alt="The Settings window, with a table of saved hosts above the default options">
 
-The table lists your saved hosts, and shows what each one will use when you connect, including the defaults. An icon is in color if the option is on, and gray if it is off. Click it to switch.
+Everything you need is in the menu, but the older Settings window is still there. To open it, hold Option and choose **Settings…**, or press Command-comma while the menu is open. It has the same settings as the menu, and a few more things:
 
-| Column | Color | Meaning |
-| --- | --- | --- |
-| **Scaling** | Blue | The other Mac's screen shrinks to fit the window |
-| **Full Screen** | Green | The session switches to full screen |
-| **High Performance** | Orange | High Performance mode is requested. The first icon turns it on and off, and the second one adds a second virtual display. **N/A on Intel** means that the host is an Intel Mac, which can't use this mode |
+- **Menu order** moves the sections without a mouse or trackpad.
+- The table lists every saved host, even those that **Hide This Mac** leaves out of the menu.
+- **Send Test Wake Packet** tests [Wake](#using-the-app) for the selected host.
 
-Clicking an icon sets that option for the one host, so it no longer follows the default. To follow the default again, double-click the host and choose **Use default**.
-
-**IP** is in black, or white in dark mode, if you saved the host by its address. For a host saved by name, the address is gray. It was looked up while Settings was open, and is only for information, because the app connects to the name. A dash means that no address was found. To see everything that was saved, double-click the host.
+The table shows what each host will use when you connect, including the defaults. Click an icon to switch it, and double-click a host to edit it. **IP** is in black, or white in dark mode, if you saved the host by its address. For a host saved by name, the address is gray. It was looked up while Settings was open, and is only for information, because the app connects to the name. A dash means that no address was found.
 
 To change the table:
 
@@ -111,36 +148,22 @@ To change the table:
 - Double-click the border to fit the column to its contents.
 - Hold the Option key and double-click any border to fit every column.
 
-Below the table are the defaults for new connections, the subnets to scan, and the settings for the app itself, including **Menu order**. **Show Saved Hosts** and **Show Subnet Scanners** choose whether the menu has those sections. You can select the gray descriptions and copy them.
-
-### The host editor
-
-<img src="docs/images/host-editor.png" width="590" alt="The Edit Host sheet, with the host's name, address, port, options and MAC address">
-
-Opens when you add or edit a saved host. **High Performance**, **Scaling** and **Full Screen** follow the defaults unless you choose something else here.
-
-### The subnet editor
-
-<img src="docs/images/subnet-editor.png" width="590" alt="The Subnets sheet, with a name, range, name server and SSH scan choice for each of two subnets">
-
-Opens from **Edit Subnets…** in the menu or in Settings. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu. The sheet opens tall enough to show all of your subnets, up to 70% of the height of the screen.
-
 ## Using the app
 
 **Allow local network access.** macOS asks for this the first time the app runs. Discovery and Wake need it. You can change it later in System Settings > Privacy & Security > Local Network.
 
 **Connect.** Choose a Mac from the menu. A saved host with a MAC address has a submenu with **Connect** and **Wake**.
 
-**Use High Performance mode.** Choose **Settings…** and turn on **Use High Performance mode by default**. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under Local Network, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
+**Use High Performance mode.** Hold Option and click the first orange icon next to **Default for Every Mac**, under Saved Hosts. Click the second one too for two virtual displays. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under Local Network, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
 
-**Use scaling.** Choose **Settings…** and turn on **Turn on scaling by default** to shrink the other Mac's screen to fit the window. It works with or without High Performance mode.
+**Use scaling.** Hold Option and click the blue icon next to **Default for Every Mac** to shrink the other Mac's screen to fit the window. It works with or without High Performance mode.
 
-**Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, use the same icons in the [table in Settings](#settings), or edit the host and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under Local Network, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
+**Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, or click **Edit** and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under Local Network, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
 
-**Use full screen.** Choose **Settings…** and turn on **Open sessions in full screen by default**. The session switches once you have signed in. The app needs your permission to control Screen Sharing. Until you give it, sessions open in a window, and the menu shows a red dot next to each Mac that would use full screen. The **Open System Settings…** button near the top of the menu does the same as the button in Settings. In System Settings it's listed as **ScreenShareMenu**, and where depends on your version of macOS:
+**Use full screen.** Hold Option and click the green icon next to **Default for Every Mac**. The session switches once you have signed in. The app needs your permission to control Screen Sharing. Until you give it, sessions open in a window, and the menu shows a red dot next to each Mac that would use full screen. Click **Open System Settings…** near the top of the menu to give it. In System Settings it's listed as **ScreenShareMenu**, and where depends on your version of macOS:
 
-- **macOS 27.3 or later:** click **Open System Settings…**. A note beside the System Settings window shows what to click. In Privacy & Security > System & App Protection Override, click **+** and choose ScreenShareMenu. Click **Choose Apps**, then **+**, open **Utilities**, and double-click **Screen Sharing**. Change **Ask First** to **Always** and click **Done**. macOS asks for your password or Touch ID twice. You don't need **Override System Protections**, which would let the app control your whole Mac.
-- **macOS 27.0 to 27.2:** click **Allow…**, and then **Open System Settings** in the message from macOS. In Privacy & Security > Device Control and Data Access, turn on ScreenShareMenu.
+- **macOS 27.3 or later:** a note beside the System Settings window shows what to click. In Privacy & Security > System & App Protection Override, click **+** and choose ScreenShareMenu. Click **Choose Apps**, then **+**, open **Utilities**, and double-click **Screen Sharing**. Change **Ask First** to **Always** and click **Done**. macOS asks for your password or Touch ID twice. You don't need **Override System Protections**, which would let the app control your whole Mac.
+- **macOS 27.0 to 27.2:** click **Open System Settings** in the message from macOS. In Privacy & Security > Device Control and Data Access, turn on ScreenShareMenu.
 - **macOS 26 or earlier:** do the same, but the list is called Accessibility.
 
 Before 27.3, macOS can't limit this to one app, so it says that ScreenShareMenu would like to control your Mac. The app uses it only to switch Screen Sharing to full screen. If ScreenShareMenu isn't in the list, click **+** and add it from Applications.
@@ -149,20 +172,21 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Skip full screen once.** Hold the Shift key while the menu is open. Each Mac that would open in full screen says **in a window** instead of showing its button. Keep holding Shift and click one, and that session stays in a window. For a saved host with a submenu, **Connect** changes to **Connect in a Window**. Your settings don't change. It doesn't work for **Connect to Server…**.
 
-**Open at login.** Move the app to your Applications folder and open it from there. Then choose **Settings…** and turn on **Open at Login**.
+**Open at login.** Move the app to your Applications folder and open it from there. Then hold Option in the menu and turn on **Open at Login**.
 
-**Add a host.** Click **Save** next to a discovered Mac, or choose **Settings…**, then **Add…**. MAC addresses can be entered as `AA:BB:CC:DD:EE:FF`, `AA-BB-CC-DD-EE-FF`, `AABB.CCDD.EEFF` or `AABBCCDDEEFF`.
+**Add a host.** Click **Save** next to a discovered Mac, or choose **Add Host…**. MAC addresses can be entered as `AA:BB:CC:DD:EE:FF`, `AA-BB-CC-DD-EE-FF`, `AABB.CCDD.EEFF` or `AABBCCDDEEFF`.
 
 **Find Macs on other networks.** Choose **Add Subnet…** in the menu, which is called **Edit Subnets…** once you have one, and add a name and a range such as `10.0.1.0/24`. Each range must use private addresses and can be `/22` at the largest, which is 1,022 addresses.
 
 - Scans run only when you ask. Click **Scan** in a subnet's submenu, or **Scan All** next to **Subnet Scanners** in the main menu, which appears once you have two subnets. The buttons leave the menu open so you can watch the results arrive. Command-R also scans all subnets, and closes the menu.
 - The menu shows how many Macs the last scan of each subnet found, and when. The app remembers these results after you quit. A Mac on the list may have gone to sleep or changed its address since then, so scan again if you can't connect.
-- Each subnet's range is shown next to its name. To hide the ranges, turn off **Show subnet numbers in the menu** in Settings.
-- To change the order of the subnets, drag them up or down in the menu. You can also drag them in **Edit Subnets…**, which is also in Settings.
+- Each subnet's range is shown next to its name. To hide the ranges, hold Option and turn off **Show Subnet Numbers**.
+- To add another subnet, hold Shift and choose **Add Subnet…**.
+- To change the order of the subnets, drag them up or down in the menu, or in **Edit Subnets…**.
 - The app scans only through a VPN, or on a network this Mac is directly connected to. Otherwise it could contact strangers' devices on a network that uses the same addresses. If a range is larger than the network this Mac is on, the app scans only this Mac's part of it.
 - Macs show their DNS name if they have one, or else their IP address. If your usual DNS server has no full name for a Mac on your own network, the app asks the Mac itself. Otherwise, it asks the subnet's first address, which is normally the router. If names come from somewhere else, enter that server's address under **Name server** in **Edit Subnets…**.
-- Each Mac's IP address is shown next to its name, with how long it took to answer in the last scan.
-- A Mac with several addresses, such as Ethernet and Wi-Fi, is listed once for each. To see only the one that answered fastest, turn on **Show each Mac only once in scan results** in Settings. The app recognizes the same Mac by its full name, so addresses without one are always listed.
+- Each Mac's IP address is shown next to its name, with how long it took to answer in the last scan. To hide the addresses, hold Option and turn off **Show IP Address** under Subnet Scanners.
+- A Mac with several addresses, such as Ethernet and Wi-Fi, is listed once for each. To see only the one that answered fastest, hold Option and turn on **Show Each Mac Only Once**. The app recognizes the same Mac by its full name, so addresses without one are always listed.
 - A Mac you saved is listed under the name you gave it. If you saved it with only its address as the name, its subnet lists the name found on the network instead.
 - When you save a Mac that has no name, the app asks for one.
 - A Mac that gave its own name is saved by that name, such as `studio.local`, which works only on the same network.
@@ -176,32 +200,32 @@ Wait for one session to open before you connect to another Mac. The app follows 
 - Without **SSH** next to it, a Mac may have Remote Login turned off, or a firewall or the VPN may block TCP port 22. The app doesn't check other ports.
 - **SSH** means that a server answered, not that your account may sign in.
 
-**Edit a host.** Hold the Option key while the menu is open. The **x** next to each saved host turns into **Edit**, which opens that host in Settings.
+**Edit a host.** Hold the Option key while the menu is open. The **x** next to each saved host turns into **Edit**, which opens that host in a window.
 
-**Hide a section of the menu.** Choose **Settings…** and turn off **Show Saved Hosts** or **Show Subnet Scanners**. Nothing is deleted, and your saved hosts still keep their own options when you connect from another section. Command-R doesn't scan while **Subnet Scanners** is hidden. Local Network always shows. Each Mac has its own choice, even with iCloud sync.
+**Hide a section of the menu.** Hold Option and click the eye next to its name. Click it again to show the section. Nothing is deleted, and your saved hosts still keep their own options when you connect from another section. Command-R doesn't scan while Subnet Scanners is hidden. Each Mac has its own choice, even with iCloud sync. If you hide all three sections, **Settings…** always shows in the menu.
 
-**Hide the keyboard hints.** Choose **Settings…** and turn off **Show keyboard hints in the menu**. The Option and Shift keys still work.
+**Hide the keyboard hints.** Hold Option and click the **x** next to a hint to hide it in that section, or turn off **Keyboard Hints** to hide all of them. The Option and Shift keys still work. To show them all again, turn **Keyboard Hints** on.
 
-**Change the order of saved hosts.** Drag them up or down in the menu. The table in Settings shows the same order. They are sorted by name until you move one. After that, a new host goes last.
+**Change the order of saved hosts.** Drag them up or down in the menu. They are sorted by name until you move one. After that, a new host goes last.
 
-**Move a section of the menu.** Drag its header up or down. You can also pick an order under **Menu order** in Settings, which works without a mouse or trackpad.
+**Move a section of the menu.** Drag its header up or down. You can also pick an order under **Menu order** in the [Settings window](#the-settings-window), which works without a mouse or trackpad.
 
-**Delete a host.** Click the **x** next to a saved host in the menu, then click **confirm?**. Closing the menu instead keeps the host. You can also delete it in Settings.
+**Delete a host.** Click the **x** next to a saved host in the menu, then click **confirm?**. Closing the menu instead keeps the host.
 
-**Hide this Mac.** The menu leaves out saved hosts and recent connections that lead to the Mac you are using, such as one that syncs from your other Macs. They stay in the table in Settings. To show them in the menu too, turn off **Hide this Mac in the menu** in Settings. The app recognizes this Mac by its own IP addresses and `127.0.0.1`. An address with a port other than 5900 always stays, because it can be a tunnel to another Mac.
+**Hide this Mac.** The menu leaves out saved hosts and recent connections that lead to the Mac you are using, such as one that syncs from your other Macs. To show them, hold Option and turn off **Hide This Mac**. The app recognizes this Mac by its own IP addresses and `127.0.0.1`. An address with a port other than 5900 always stays, because it can be a tunnel to another Mac.
 
 **Start over.** Choose **Reset All Settings** and confirm to remove every saved host and subnet, their order, and the subnets' scan results. Your other settings, the menu order and recent connections stay as they are.
 
-**Close Settings or quit.** Command-Q and Command-W close the Settings window, and the app keeps running. To quit, choose **Quit Screen Share Menu** in the menu.
+**Close a window or quit.** Command-Q and Command-W close the window you are using, and the app keeps running. To quit, choose **Quit Screen Share Menu** in the menu.
 
-**Update the app.** The app checks for a new version once a day. When there is one, the menu shows **⬆️ Update to** and the version number. Choose it to read what's new, then click **Install Update**. The app checks the download, replaces itself and opens again with your settings. Save any changes you are making in Settings first.
+**Update the app.** The app checks for a new version once a day. When there is one, the menu shows **🟢 Update to** and the version number. Choose it to read what's new, then click **Install Update**. The app checks the download, replaces itself and opens again with your settings. Save any changes you are making to a host or subnet first.
 
 - To check now, choose **Check for Updates…** in the menu.
-- To stop the daily check, choose **Settings…** and turn off **Check for updates automatically**.
+- To stop the daily check, hold Option and turn off **Check for Updates Daily**.
 - To check, the app downloads a small file from GitHub. It doesn't send your settings, or any information about your Macs.
 - Versions 1.15 and earlier can't update themselves. Install a newer one by hand once.
 
-**Sync with iCloud.** Choose **Settings…** and turn on **Sync with iCloud** on each Mac. They must all use the same Apple Account. The first time, the app combines the lists from your Macs. If two of them have the same host or subnet, it keeps the one from the Mac that started to sync first. Subnets count as the same only if their ranges are identical, so `10.0.0.0/23` and `10.0.1.0/24` both stay, even with the same name. Delete the one you don't need.
+**Sync with iCloud.** Hold Option in the menu and turn on **Sync with iCloud** on each Mac. They must all use the same Apple Account. The first time, the app combines the lists from your Macs. If two of them have the same host or subnet, it keeps the one from the Mac that started to sync first. Subnets count as the same only if their ranges are identical, so `10.0.0.0/23` and `10.0.1.0/24` both stay, even with the same name. Delete the one you don't need.
 
 - It syncs saved hosts, subnets, the order of both, and the defaults for High Performance mode, scaling and full screen. Everything else stays on each Mac, including scan results, recent connections and permissions.
 - If you change the same host on two Macs, the newest change wins. Changes normally arrive within a few minutes.
@@ -209,9 +233,9 @@ Wait for one session to open before you connect to another Mac. The app follows 
 - Turning it off leaves the settings on that Mac as they are.
 - Names, addresses and MAC addresses of your hosts are stored in your iCloud account. If they belong to an employer, check that this is allowed.
 
-**Change the menu bar icon.** Choose **Settings…** and turn on **Use a color menu bar icon**. The app's version is shown in the same place.
+**Change the menu bar icon.** It is in color to begin with. For the one-color version, hold Option and turn off **Color Menu Bar Icon**.
 
-**Set up Wake.** Edit the saved host and enter its MAC address, because saving a discovered Mac doesn't fill it in. On the Mac you want to wake, turn on "Wake for network access" in System Settings. To test it, select the host in Settings and click **Send Test Wake Packet**.
+**Set up Wake.** Edit the saved host and enter its MAC address, because saving a discovered Mac doesn't fill it in. On the Mac you want to wake, turn on "Wake for network access" in System Settings. To test it, select the host in the [Settings window](#the-settings-window) and click **Send Test Wake Packet**.
 
 ## Troubleshooting
 
@@ -224,7 +248,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 | Wake does nothing | The MAC address belongs to the network connection the Mac is using, and both Macs are on the same local network. The packet is a broadcast, so routers normally don't forward it. "Packet sent" means it left this Mac, not that the other Mac woke up. |
 | High Performance isn't used | Both Macs have Apple silicon and macOS 14 or later, and the other Mac has no other High Performance session open. Each Mac allows only one at a time. |
 | Sessions don't open in full screen | Full screen is on by default or for that saved host, and the menu doesn't say **Permission needed.** The switch happens only if you sign in within two minutes. |
-| The app doesn't open at login | Open at Login is on in the app's Settings, and the app is allowed in System Settings > General > Login Items. |
+| The app doesn't open at login | **Open at Login** is on in the menu while you hold Option, and the app is allowed in System Settings > General > Login Items. |
 | The app doesn't update | It is in your Applications folder, not opened from the disk image, and this Mac can reach github.com and raw.githubusercontent.com. |
 | Settings don't sync | Sync with iCloud is on for both Macs, and they use the same Apple Account. An employer that manages a Mac can turn off iCloud. |
 | A recent connection never worked | Hosts are added when Screen Sharing opens, even if signing in then fails. |
