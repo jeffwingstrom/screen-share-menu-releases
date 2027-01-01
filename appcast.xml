@@ -5,24 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.31</title>
-            <pubDate>Thu, 31 Dec 2026 18:37:02 -0600</pubDate>
+            <title>1.32</title>
+            <pubDate>Fri, 01 Jan 2027 02:51:12 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>94</sparkle:version>
-            <sparkle:shortVersionString>1.31</sparkle:shortVersionString>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>1.32</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**Sync with iCloud** now also keeps the look of the menu the same on your Macs.
+            <description sparkle:format="markdown"><![CDATA[The settings in the menu now have checkboxes like the ones in the Settings window.
 
-- **What's new in the sync:** the order of the sections, which ones are hidden, and the settings for what they show, such as **Show IP Address** and **Show Subnet Numbers**. The same settings in each subnet's menu sync too, and so do **Keyboard Hints** and **Color Menu Bar Icon**
-- **The first time:** each setting comes from the Mac that shares it first, so update the Mac with the look you want before the others. Settings that you never changed don't replace the ones on your other Macs
-- **What stays on each Mac:** **Hide This Mac**, **Sticky Option Key**, **Open at Login**, **Check for Updates Daily**, scan results and recent connections
-- Your Macs need version 1.31 to share these settings. Hosts and subnets still sync with earlier versions
+- **Checkboxes:** a setting that is on has a blue box with a check, or a box in the accent color you chose in System Settings. One that is off has an empty box, so it's easier to see what you can turn on. This includes the settings in each subnet's menu and the choices under **Scan for:**
+- **Settings…:** the item for the older Settings window now shows only while you hold both Option and Shift. Command-comma still opens the window while the menu is open. If you hide all three sections of the menu, the item always shows
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.31/ScreenShareMenu-1.31.dmg" length="3863587" type="application/octet-stream" sparkle:edSignature="H7wMob6p5xic4TYrJVq2dKvCMksMVLh4WS4GVzdd7MWES8Nb2aseAttFJBnr86s10MVdTU0Lwl5aZhvnjcOBCA=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.32/ScreenShareMenu-1.32.dmg" length="3862926" type="application/octet-stream" sparkle:edSignature="6Enm7wrQTTm9yrK3BNBoSiHTLqRblTsLuYOhn03i4ZCd4oEUFK8V5HpelonXc3ok3xf/ZU1Bx9CtikVuuRq/Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7mGNwil30iS4eiQXosvujRqS7FRk1Vi42tEqhEA4D1beo+JjDVFs3DgFfwZ/rbRLA36im4dSJKszkB24UsbZDw==
-length: 2183
+edSignature: bruC+YIWyy3IQdICWgmsb+zSH+6X88L1dzA/ka4UTEa1db/Ihfg46TRCHBSNlpLh4ZUiw+SjEfv+hTeRTnIDCg==
+length: 1961
 -->
