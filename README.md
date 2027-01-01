@@ -57,7 +57,7 @@ Click the monitor and pointer in the menu bar to open it. Click a Mac to connect
 
 ### Changing settings
 
-<img src="docs/images/menu-option.png" width="410" alt="The menu while the Option key is held, with an eye next to the name of each section, option icons and an Edit button on each saved host, and settings with checkmarks">
+<img src="docs/images/menu-option.png" width="410" alt="The menu while the Option key is held, with an eye next to the name of each section, option icons and an Edit button on each saved host, and settings with checkboxes">
 
 Hold the Option key while the menu is open. The settings appear, and the menu stays open when you click one. To keep them there without holding the key, turn on **Sticky Option Key**. Then press Option once to show the settings, and again to hide them. The menu always opens without them.
 
@@ -91,7 +91,8 @@ Below the sections:
 - **Color Menu Bar Icon** changes the icon in the menu bar.
 - **Sticky Option Key**, **Open at Login** and **Sync with iCloud** are on or off. A line below **Open at Login** or **Sync with iCloud** says if there is a problem.
 - **Check for Updates Daily** looks for a new version once a day.
-- **Settings…** opens the [Settings window](#the-settings-window).
+
+Hold Option and Shift together to see **Settings…** too, which opens the older [Settings window](#the-settings-window).
 
 ### Changing the order
 
@@ -154,7 +155,7 @@ Opens from **Edit Subnets…** in the menu. Each subnet has a name, a range, an 
 
 <img src="docs/images/settings.png" width="590" alt="The Settings window, with a table of saved hosts above the default options">
 
-Everything you need is in the menu, but the older Settings window is still there. To open it, hold Option and choose **Settings…**, or press Command-comma while the menu is open. It has the same settings as the menu, and a few more things:
+Everything you need is in the menu, but the older Settings window is still there. To open it, hold Option and Shift and choose **Settings…**, or press Command-comma while the menu is open. It has the same settings as the menu, and a few more things:
 
 - **Menu order** and **Order of results** move the sections without a mouse or trackpad.
 - The table lists every saved host, even those that **Hide This Mac** leaves out of the menu.
@@ -231,7 +232,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Edit a host.** Hold the Option key while the menu is open. The **x** next to each saved host turns into **Edit**, which opens that host in a window.
 
-**Hide a section of the menu.** Hold Option and click the eye next to its name. Click it again to show the section. Nothing is deleted, and your saved hosts still keep their own options when you connect from another section. Command-R doesn't scan while Subnet Scanners is hidden. Each Mac has its own choice, even with iCloud sync. If you hide all three sections, **Settings…** always shows in the menu.
+**Hide a section of the menu.** Hold Option and click the eye next to its name. Click it again to show the section. Nothing is deleted, and your saved hosts still keep their own options when you connect from another section. Command-R doesn't scan while Subnet Scanners is hidden. With iCloud sync on, your other Macs hide it too. If you hide all three sections, **Settings…** always shows in the menu.
 
 **Hide the keyboard hints.** Hold Option and click the **x** next to a hint to hide it in that section, or turn off **Keyboard Hints** to hide all of them. The Option and Shift keys still work. To show them all again, turn **Keyboard Hints** on.
 
