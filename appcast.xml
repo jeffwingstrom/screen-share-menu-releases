@@ -5,25 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.33</title>
-            <pubDate>Fri, 01 Jan 2027 14:19:58 -0600</pubDate>
+            <title>1.34</title>
+            <pubDate>Fri, 01 Jan 2027 15:24:54 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>97</sparkle:version>
-            <sparkle:shortVersionString>1.33</sparkle:shortVersionString>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>1.34</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now look for SSH and file sharing right from a subnet's menu, with checkboxes next to the name of each section.
+            <description sparkle:format="markdown"><![CDATA[You can now hide the header of each section of the menu, and **Reset All Settings** resets all settings. The sections also start in a new order.
 
-- **Scan SSH and Scan SMB:** each section of a subnet's menu has these two checkboxes, and you no longer need the Option key to see them. Turning one on scans for that section right away, and leaves the other sections as they are. If you turn it off and on again while the menu is open, the results come back without another scan. They are off at first, and what you chose in an earlier version stays on
-- **Narrower menu:** a subnet's menu only has room for the SSH or SMB buttons while at least one of its sections uses them
-- **Hide them:** hold Option and click the eye next to **Scan SSH** or **Scan SMB** to hide that checkbox and its buttons in a section. Scans don't look for what is hidden
-- **Other Devices:** when you tick this under **Scan for:**, nothing is checked for you any more. Turn on **Scan SSH**, **Scan SMB** or both to find devices. The section stays in the menu even if a scan finds nothing
-- **Scan for:** the list no longer has the **All**, **None**, **Macs only**, **PCs only** and **Other Devices only** buttons. The **Edit Subnets…** window still has them
+- **Show Section Header:** hold Option to see this checkbox in LAN Scanner, Subnet Scanners and Saved Hosts. Turn it off to hide the section's name and everything next to it. The section's rows stay in the menu. If you turn it on again, the reminder of the Option and Shift keys is as you left it
+- **Reset All Settings:** it used to remove only the saved hosts and subnets. Now it also sets everything else to how it is after a first install, such as **Show IP Address** and the order of the menu. With **Sync with iCloud** on, that reaches your other Macs too. Recent connections, **Open at Login** and **Sync with iCloud** stay as they are
+- **Order of the sections:** new installs start with LAN Scanner, then Saved Hosts, then Subnet Scanners. If you ever moved a section, your order stays. **Reset All Settings** sets the new one
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.33/ScreenShareMenu-1.33.dmg" length="3917935" type="application/octet-stream" sparkle:edSignature="Y7odvLqKsslCOTpIkohPJs7wCzlRQE1y+J8B4pq/1QG255E4TW1gpHJfyMy5rA0e/eVVDNqxvJfFiq7qeprTCg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.34/ScreenShareMenu-1.34.dmg" length="3942421" type="application/octet-stream" sparkle:edSignature="JCE9jUsL43UvakEExDHe/fBtJOAH2hGs/KQko8JZnwdEFHuvrFkjcHN0DiZ6uOCV5B3eK0c8oJci10e10zNcCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GvFmmi/3VkdQMmEfRROcS6O/z4+hJWxRWkc8Q3AA/KZwoo6giwEilxes99QfjuoMg+bD0RgD8k7BWQcngoxZBg==
-length: 2558
+edSignature: bIbTdZcwI5hqWnBc9FdpcKHdXH2jfY+CpO+yVYM46mCusMzUTPA75k+bHXYN1hxCtveTQPn0XinqhEY8fFQVAQ==
+length: 2332
 -->
