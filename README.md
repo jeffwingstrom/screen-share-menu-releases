@@ -120,21 +120,22 @@ Click the **i** next to a section's name to read what the section looks for. Cli
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="460" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
+<img src="docs/images/subnet-menu.png" width="450" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button, and checkboxes named Scan SSH and Scan SMB next to the name of each section. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
 
 Point to a subnet to see what the last scan found, each with its IP address and how long it took to answer. Macs, PCs and other devices have a section each. Click a name to connect.
 
+- **Scan SSH** and **Scan SMB** look for SSH and file sharing in that section. Both are off at first. Turning one on scans the subnet for that section right away. If you turn it off and on again while the menu is open, the results come back without another scan.
 - **SSH** is purple if the computer has SSH turned on, and opens a session in Terminal.
 - **SMB** is blue if it has file sharing turned on, and opens its shared folders in Finder.
 - A gray button means that the computer didn't answer to that in the last scan.
 - **Scan for:** shows a list of what to look for. **Scan** checks the subnet again. Both leave the menu open.
 
-<img src="docs/images/subnet-option.png" width="460" alt="The same submenu while the Option key is held, with an eye next to the name of each section and above each column of buttons, and three settings below each section. SSH is off for the Windows PCs, so its eye is crossed out beside a gray SSH button">
+<img src="docs/images/subnet-option.png" width="450" alt="The same submenu while the Option key is held, with an eye next to the name of each section and after each Scan SSH and Scan SMB checkbox, and three settings below each section">
 
 Hold the Option key to change the sections:
 
 - **The eye next to a name** hides the section or shows it again. Scans look only for what shows.
-- **The eye above the SSH or SMB buttons** turns them on or off for that section. While they are off, the eye is crossed out, with a gray button beside it.
+- **The eye next to Scan SSH or Scan SMB** hides that checkbox and its buttons in that section, or shows them again. Scans don't look for what is hidden.
 - **Show IP Address**, **Show Latency** and **Show Each Mac Only Once** are below each section. They are the same in every subnet.
 
 Drag a header to move its section in every subnet.
@@ -206,7 +207,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 **Find computers on other networks.** Choose **Add Subnet…** in the menu, which is called **Edit Subnets…** once you have one, and add a name and a range such as `10.0.1.0/24`. Each range must use private addresses and can be `/22` at the largest, which is 1,022 addresses.
 
 - Scans run only when you ask. Click **Scan** in a subnet's submenu, or **Scan All** next to **Subnet Scanners** in the main menu, which appears once you have two subnets. The buttons leave the menu open so you can watch the results arrive. Command-R also scans all subnets, and closes the menu.
-- Scans look for Macs and PCs at first. To change that, click the button next to **Scan for:** in the subnet's menu, and tick what you want. **All**, **None**, **Macs only**, **PCs only** and **Other Devices only** set them with one click, and leave your SSH and file sharing choices alone.
+- Scans look for Macs and PCs at first. To change that, click the button next to **Scan for:** in the subnet's menu, and tick what you want.
 - The menu shows how many Macs and PCs the last scan of each subnet found, and when. The app remembers these results after you quit. A computer on the list may have gone to sleep or changed its address since then, so scan again if you can't connect.
 - Each subnet's range is shown next to its name. To hide the ranges, hold Option and turn off **Show Subnet Numbers**.
 - To add another subnet, hold Shift and choose **Add Subnet…**.
@@ -222,11 +223,11 @@ Wait for one session to open before you connect to another Mac. The app follows 
 - A Mac named by the router is still saved by IP address, because other DNS servers may not know its name. A Mac saved by IP address stops working if its address changes, so ask for a reserved address or a DNS name.
 - Ask whoever runs the network before you scan it, because security tools can report scans.
 
-**Connect with SSH or open shared folders.** In a subnet's menu, hold Option and click the eye above the **SSH** or **SMB** buttons of a section to look for them there. Then scan again. Each section of each subnet has its own choice.
+**Connect with SSH or open shared folders.** In a subnet's menu, turn on **Scan SSH** or **Scan SMB** in a section to look for them there. That starts a scan. Each section of each subnet has its own choice.
 
 - **SSH** opens in Terminal, which uses your user name on this Mac and asks for the password. To use another name, type `ssh name@address` in Terminal yourself.
 - **SMB** opens in Finder, which asks for a user name and password if it needs them.
-- To find servers, routers and other devices, tick **Other Devices** under **Scan for:**. Scans then check every address for SSH and file sharing. Click a device's name to connect with the first one it has. They aren't included in the number of Macs and PCs in the menu.
+- To find servers, routers and other devices, tick **Other Devices** under **Scan for:**, and then turn on **Scan SSH**, **Scan SMB** or both in that section. Scans then check every address for those. Click a device's name to connect with the first one it has. They aren't included in the number of Macs and PCs in the menu.
 - A gray **SSH** button can mean that Remote Login is turned off, or that a firewall or the VPN blocks TCP port 22. For **SMB**, it is File Sharing and TCP port 445. The app doesn't check other ports.
 - A colored button means that the computer answered, not that your account may sign in.
 
