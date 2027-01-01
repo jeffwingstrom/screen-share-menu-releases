@@ -5,32 +5,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.29</title>
-            <pubDate>Wed, 30 Dec 2026 22:03:14 -0600</pubDate>
+            <title>1.30</title>
+            <pubDate>Thu, 31 Dec 2026 18:11:38 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>83</sparkle:version>
-            <sparkle:shortVersionString>1.29</sparkle:shortVersionString>
+            <sparkle:version>93</sparkle:version>
+            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The settings are now in the menu. Hold the Option key (⌥) to see them.
+            <description sparkle:format="markdown"><![CDATA[The menu now has Windows PCs next to your Macs. Their Remote Desktop sessions open in Microsoft's Windows App.
 
-- **Settings:** while you hold ⌥, on/off settings such as **Hide This Mac** and **Open at Login** show near the bottom of the menu. The menu stays open when you click one
-- **Sticky Option Key:** turn this on to keep the settings in the menu after you press and release ⌥. Press it again to hide them
-- **Defaults:** **Default for Every Mac**, under Saved Hosts, has the same icons as each host, for scaling, full screen and High Performance
-- **Sections:** click the eye next to a section to hide or show it. Local Network can be hidden now too. If you hide all three, **Settings…** shows in the menu
-- **Subnet Scanners:** a green dot means that this Mac is connected to the subnet. Otherwise the dot is only an outline
-- **IP addresses:** **Show IP Address** hides or shows them, separately for Local Network, Saved Hosts and the Macs that scans find
-- **Add Host…** is in the menu, under Saved Hosts. Hold Shift to change **Edit Subnets…** to **Add Subnet…**, which starts a new subnet right away
-- You now edit hosts and subnets in windows of their own
-- All three section headers say what the ⌥ and Shift keys do. To hide one of these hints, hold ⌥ and click its x
-- The larger drag handles no longer show while you hold ⌥. Point to something you can drag to see its small handle
-- The menu bar icon is in color unless you chose otherwise. To change it, hold ⌥ and click **Color Menu Bar Icon**
-- A new version is marked with 🟢
+- **Find PCs:** subnet scans also list Windows PCs with Remote Desktop turned on, under **Windows Remote Desktop**. Scan again to see them
+- **Add a PC:** click **Save** next to one that a scan found, or choose **Add Host…**, then **Windows PC**. Remote Desktop must be turned on in the PC's settings
+- **Connect:** click the PC in the menu. Windows App opens and asks for your user name and password. If you don't have Windows App, the menu offers to open its page in the App Store
+- **Full screen:** hold ⌥ to see two green icons next to a PC. The first is for full screen. The second asks Windows App to use all of your displays, but it may still use only one. Hold Shift to open one session in a window. This needs no permission from macOS
+- PCs work with **Wake**, **Recent Connections** and iCloud too. Other Macs show them after you update the app there
+- **Choose what to scan for:** click the button next to **Scan for:** in a subnet's menu, and tick Mac Screen Sharing, Windows Remote Desktop, Other Devices, or any mix of them. **All**, **None**, **Macs only**, **PCs only** and **Other Devices only** set them with one click. This replaces the **SSH scan** buttons. Macs and PCs are on at first
+- **SSH and file sharing for each section:** hold ⌥ in a subnet's menu, and click the eye above the **SSH** or **SMB** buttons to turn them on or off for that section. While they are off, the eye has a line through it and a gray button next to it. A colored **SSH** button connects in Terminal, and a colored **SMB** button opens the shared folders in Finder. A gray one means that the computer didn't answer to that. SSH stays on only for subnets that were set to **All devices**
+- **Arrange the results:** drag a header in a subnet's menu, such as **Mac Screen Sharing**, to move its section. Hold ⌥ to show or hide sections with the eye next to each header
+- **Save and unsave:** click **Saved** next to a computer to take it out of Saved Hosts. Click **Save** to put it back. Its settings come back too, if the app is sure that it's the same computer
+- **Quicker to remove:** the x next to a saved host removes it with one click, without asking
+- **New settings for subnet scanners:** hold ⌥ to turn off the availability dot, or to put it in front of the subnet's name. In a subnet's menu, each section has its own settings for the IP address, the response time, and showing each computer only once. They are the same in every subnet
+- **Click the keys:** click **⌥ edit** or **Shift mode** in a section header to keep that key on. Click it again, or press the key, to turn it off. Its picture is filled in while the key is on
+- **Saved Hosts** has an info button, like the other sections
+- **A shorter menu:** the app’s own settings are now in two columns
+- **Fixed:** buttons in the menu could be out of line right after you changed a setting
+- **LAN Scanner (Macs/Bonjour)** is the new name of the Local Network section
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.29/ScreenShareMenu-1.29.dmg" length="3440654" type="application/octet-stream" sparkle:edSignature="0VlF3jKd4GdmY+BCmbpnvBpBVKld2e3/bPpGv6aktV4gPoE+HcCSu7XOFOJJFFdwOkyElIJm0P92wqQazSKJCg=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.30/ScreenShareMenu-1.30.dmg" length="3833114" type="application/octet-stream" sparkle:edSignature="vAK95Qhu9lzZ3yGh52a28yBH0jZoNWvgXwtDavyc22IZHAYzHCuJhGzz8PoYrE+TE1TlNUZuDyD+JIUFJTywCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: J0+7WUKvlJFMzfBUgZQzVXH8rmjbjwvDmymDyx0qGWasY38WohifJJ0sZbsrZrv1kmt8RcKUW77WIfbuJ7GuAw==
-length: 2880
+edSignature: B8jhyLXOBVG4rBsk9OL3iuDblpTgNfB0Ow1r3JWshkkEbuE5xOxkDvLDO+/bNIEE2KvetPEBDbl4aYk0AkFWDA==
+length: 4409
 -->
