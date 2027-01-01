@@ -5,36 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.30</title>
-            <pubDate>Thu, 31 Dec 2026 18:11:38 -0600</pubDate>
+            <title>1.31</title>
+            <pubDate>Thu, 31 Dec 2026 18:37:02 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>93</sparkle:version>
-            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
+            <sparkle:version>94</sparkle:version>
+            <sparkle:shortVersionString>1.31</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The menu now has Windows PCs next to your Macs. Their Remote Desktop sessions open in Microsoft's Windows App.
+            <description sparkle:format="markdown"><![CDATA[**Sync with iCloud** now also keeps the look of the menu the same on your Macs.
 
-- **Find PCs:** subnet scans also list Windows PCs with Remote Desktop turned on, under **Windows Remote Desktop**. Scan again to see them
-- **Add a PC:** click **Save** next to one that a scan found, or choose **Add Host…**, then **Windows PC**. Remote Desktop must be turned on in the PC's settings
-- **Connect:** click the PC in the menu. Windows App opens and asks for your user name and password. If you don't have Windows App, the menu offers to open its page in the App Store
-- **Full screen:** hold ⌥ to see two green icons next to a PC. The first is for full screen. The second asks Windows App to use all of your displays, but it may still use only one. Hold Shift to open one session in a window. This needs no permission from macOS
-- PCs work with **Wake**, **Recent Connections** and iCloud too. Other Macs show them after you update the app there
-- **Choose what to scan for:** click the button next to **Scan for:** in a subnet's menu, and tick Mac Screen Sharing, Windows Remote Desktop, Other Devices, or any mix of them. **All**, **None**, **Macs only**, **PCs only** and **Other Devices only** set them with one click. This replaces the **SSH scan** buttons. Macs and PCs are on at first
-- **SSH and file sharing for each section:** hold ⌥ in a subnet's menu, and click the eye above the **SSH** or **SMB** buttons to turn them on or off for that section. While they are off, the eye has a line through it and a gray button next to it. A colored **SSH** button connects in Terminal, and a colored **SMB** button opens the shared folders in Finder. A gray one means that the computer didn't answer to that. SSH stays on only for subnets that were set to **All devices**
-- **Arrange the results:** drag a header in a subnet's menu, such as **Mac Screen Sharing**, to move its section. Hold ⌥ to show or hide sections with the eye next to each header
-- **Save and unsave:** click **Saved** next to a computer to take it out of Saved Hosts. Click **Save** to put it back. Its settings come back too, if the app is sure that it's the same computer
-- **Quicker to remove:** the x next to a saved host removes it with one click, without asking
-- **New settings for subnet scanners:** hold ⌥ to turn off the availability dot, or to put it in front of the subnet's name. In a subnet's menu, each section has its own settings for the IP address, the response time, and showing each computer only once. They are the same in every subnet
-- **Click the keys:** click **⌥ edit** or **Shift mode** in a section header to keep that key on. Click it again, or press the key, to turn it off. Its picture is filled in while the key is on
-- **Saved Hosts** has an info button, like the other sections
-- **A shorter menu:** the app’s own settings are now in two columns
-- **Fixed:** buttons in the menu could be out of line right after you changed a setting
-- **LAN Scanner (Macs/Bonjour)** is the new name of the Local Network section
+- **What's new in the sync:** the order of the sections, which ones are hidden, and the settings for what they show, such as **Show IP Address** and **Show Subnet Numbers**. The same settings in each subnet's menu sync too, and so do **Keyboard Hints** and **Color Menu Bar Icon**
+- **The first time:** each setting comes from the Mac that shares it first, so update the Mac with the look you want before the others. Settings that you never changed don't replace the ones on your other Macs
+- **What stays on each Mac:** **Hide This Mac**, **Sticky Option Key**, **Open at Login**, **Check for Updates Daily**, scan results and recent connections
+- Your Macs need version 1.31 to share these settings. Hosts and subnets still sync with earlier versions
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.30/ScreenShareMenu-1.30.dmg" length="3833114" type="application/octet-stream" sparkle:edSignature="vAK95Qhu9lzZ3yGh52a28yBH0jZoNWvgXwtDavyc22IZHAYzHCuJhGzz8PoYrE+TE1TlNUZuDyD+JIUFJTywCQ=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.31/ScreenShareMenu-1.31.dmg" length="3863587" type="application/octet-stream" sparkle:edSignature="H7wMob6p5xic4TYrJVq2dKvCMksMVLh4WS4GVzdd7MWES8Nb2aseAttFJBnr86s10MVdTU0Lwl5aZhvnjcOBCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: B8jhyLXOBVG4rBsk9OL3iuDblpTgNfB0Ow1r3JWshkkEbuE5xOxkDvLDO+/bNIEE2KvetPEBDbl4aYk0AkFWDA==
-length: 4409
+edSignature: 7mGNwil30iS4eiQXosvujRqS7FRk1Vi42tEqhEA4D1beo+JjDVFs3DgFfwZ/rbRLA36im4dSJKszkB24UsbZDw==
+length: 2183
 -->
