@@ -5,22 +5,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.32</title>
-            <pubDate>Fri, 01 Jan 2027 02:51:12 -0600</pubDate>
+            <title>1.33</title>
+            <pubDate>Fri, 01 Jan 2027 14:19:58 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>95</sparkle:version>
-            <sparkle:shortVersionString>1.32</sparkle:shortVersionString>
+            <sparkle:version>97</sparkle:version>
+            <sparkle:shortVersionString>1.33</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The settings in the menu now have checkboxes like the ones in the Settings window.
+            <description sparkle:format="markdown"><![CDATA[You can now look for SSH and file sharing right from a subnet's menu, with checkboxes next to the name of each section.
 
-- **Checkboxes:** a setting that is on has a blue box with a check, or a box in the accent color you chose in System Settings. One that is off has an empty box, so it's easier to see what you can turn on. This includes the settings in each subnet's menu and the choices under **Scan for:**
-- **Settings…:** the item for the older Settings window now shows only while you hold both Option and Shift. Command-comma still opens the window while the menu is open. If you hide all three sections of the menu, the item always shows
+- **Scan SSH and Scan SMB:** each section of a subnet's menu has these two checkboxes, and you no longer need the Option key to see them. Turning one on scans for that section right away, and leaves the other sections as they are. If you turn it off and on again while the menu is open, the results come back without another scan. They are off at first, and what you chose in an earlier version stays on
+- **Narrower menu:** a subnet's menu only has room for the SSH or SMB buttons while at least one of its sections uses them
+- **Hide them:** hold Option and click the eye next to **Scan SSH** or **Scan SMB** to hide that checkbox and its buttons in a section. Scans don't look for what is hidden
+- **Other Devices:** when you tick this under **Scan for:**, nothing is checked for you any more. Turn on **Scan SSH**, **Scan SMB** or both to find devices. The section stays in the menu even if a scan finds nothing
+- **Scan for:** the list no longer has the **All**, **None**, **Macs only**, **PCs only** and **Other Devices only** buttons. The **Edit Subnets…** window still has them
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.32/ScreenShareMenu-1.32.dmg" length="3862926" type="application/octet-stream" sparkle:edSignature="6Enm7wrQTTm9yrK3BNBoSiHTLqRblTsLuYOhn03i4ZCd4oEUFK8V5HpelonXc3ok3xf/ZU1Bx9CtikVuuRq/Aw=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.33/ScreenShareMenu-1.33.dmg" length="3917935" type="application/octet-stream" sparkle:edSignature="Y7odvLqKsslCOTpIkohPJs7wCzlRQE1y+J8B4pq/1QG255E4TW1gpHJfyMy5rA0e/eVVDNqxvJfFiq7qeprTCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bruC+YIWyy3IQdICWgmsb+zSH+6X88L1dzA/ka4UTEa1db/Ihfg46TRCHBSNlpLh4ZUiw+SjEfv+hTeRTnIDCg==
-length: 1961
+edSignature: GvFmmi/3VkdQMmEfRROcS6O/z4+hJWxRWkc8Q3AA/KZwoo6giwEilxes99QfjuoMg+bD0RgD8k7BWQcngoxZBg==
+length: 2558
 -->
