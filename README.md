@@ -66,6 +66,7 @@ In the sections:
 - **The eye** hides a section or shows it again. While it is hidden, only its name shows, and only while you hold Option.
 - **The x** next to the reminder of the two keys hides it for that section.
 - **Show IP Address** shows the addresses in LAN Scanner or in Saved Hosts. Each has its own setting.
+- **Show Section Header** shows the name of the section and everything next to it. While it is off, the header's place stays empty until you let go of Option.
 - **Show Subnet Availability** shows the dot that says whether this Mac is connected to a subnet. **Show Availability Icon Before Subnet Name** puts the dot in front of the name.
 - **Show Subnet Numbers** shows each subnet's range next to its name.
 - **Default for Every Mac** sets what new connections use, with the same icons as the hosts below it.
@@ -96,7 +97,7 @@ Hold Option and Shift together to see **Settings…** too, which opens the older
 
 ### Changing the order
 
-Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. A small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place.
+At first, the sections are LAN Scanner, Saved Hosts and then Subnet Scanners. Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. A small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place.
 
 ### Seeing each Mac's model
 
@@ -235,6 +236,8 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Hide a section of the menu.** Hold Option and click the eye next to its name. Click it again to show the section. Nothing is deleted, and your saved hosts still keep their own options when you connect from another section. Command-R doesn't scan while Subnet Scanners is hidden. With iCloud sync on, your other Macs hide it too. If you hide all three sections, **Settings…** always shows in the menu.
 
+**Hide a section's header.** Hold Option and turn off **Show Section Header** in that section. Its rows stay in the menu, without the name, the **i**, the key hints and **Scan All**. Command-R still scans all subnets while the menu is open. Turn it on again to move or hide the section, because that takes the header. The key hints come back as you left them.
+
 **Hide the keyboard hints.** Hold Option and click the **x** next to a hint to hide it in that section, or turn off **Keyboard Hints** to hide all of them. The Option and Shift keys still work. To show them all again, turn **Keyboard Hints** on.
 
 **Change the order of saved hosts.** Drag them up or down in the menu. They are sorted by name until you move one. After that, a new host goes last.
@@ -247,7 +250,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Hide this Mac.** The menu leaves out saved hosts and recent connections that lead to the Mac you are using, such as one that syncs from your other Macs. To show them, hold Option and turn off **Hide This Mac**. The app recognizes this Mac by its own IP addresses and `127.0.0.1`. An address with a port other than 5900 always stays, because it can be a tunnel to another Mac.
 
-**Start over.** Choose **Reset All Settings** and confirm to remove every saved host and subnet, their order, and the subnets' scan results. Your other settings, the menu order and recent connections stay as they are.
+**Start over.** Choose **Reset All Settings** and confirm to remove every saved host and subnet, and set everything else to how it is after a first install. Recent connections, **Open at Login** and **Sync with iCloud** stay as they are.
 
 **Close a window or quit.** Command-Q and Command-W close the window you are using, and the app keeps running. To quit, choose **Quit Screen Share Menu** in the menu.
 
@@ -264,7 +267,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 - It also syncs how the menu looks: the order of the sections, which ones are hidden, and the settings for what they show, in the menu and in each subnet's menu. **Keyboard Hints** and **Color Menu Bar Icon** sync too. The first time, each setting comes from the Mac that shared it first. Settings that you never changed don't replace the ones on your other Macs.
 - Everything else stays on each Mac, including **Hide This Mac**, **Sticky Option Key**, **Open at Login**, scan results, recent connections and permissions.
 - If you change the same host on two Macs, the newest change wins. Changes normally arrive within a few minutes.
-- Deleting a host or subnet removes it from every Mac that syncs. So does **Reset All Settings**. To clear only one Mac, turn off **Sync with iCloud** there first.
+- Deleting a host or subnet removes it from every Mac that syncs. **Reset All Settings** does that too, and resets the settings that sync. To reset only one Mac, turn off **Sync with iCloud** there first.
 - Turning it off leaves the settings on that Mac as they are.
 - Names, addresses and MAC addresses of your hosts are stored in your iCloud account. If they belong to an employer, check that this is allowed.
 
