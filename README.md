@@ -43,13 +43,13 @@ The app is a menu in the menu bar. Its settings show in the menu while you hold 
 
 ### The menu
 
-<img src="docs/images/menu.png" width="410" alt="The menu, with sections for the LAN Scanner, Subnet Scanners and Saved Hosts, a reminder of two keys next to the name of each, and then commands and the app's version">
+<img src="docs/images/menu.png" width="410" alt="The menu, with sections for the LAN Scanner, Saved Hosts and Subnet Scanners, a reminder of two keys next to the name of each, and then commands and the app's version">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
 - **LAN Scanner (Macs/Bonjour)** lists the Macs found nearby, with the icon and IP address of each one. **Save** adds one to Saved Hosts, and changes to **Saved**. Click **Saved** to take it out again.
-- **Subnet Scanners** lists the networks you added, with their numbers, how many Macs and PCs the last scan found, and when. The dot is green while this Mac is connected to the network, directly or over a VPN. Otherwise it is only an outline. **Scan All** appears once you have two.
 - **Saved Hosts** lists the Macs and PCs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under LAN Scanner, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host. Hold the Option key to turn each **x** into **Edit**. **Add Host…** opens the [host editor](#the-host-editor).
+- **Subnet Scanners** lists the networks you added, with their numbers, how many Macs and PCs the last scan found, and when. The dot is green while this Mac is connected to the network, directly or over a VPN. Otherwise it is only an outline. **Scan All** appears once you have two.
 - **Recent Connections** opens a list of the last 10 hosts, and **Connect to Server…** asks for an address.
 - **Check for Updates…** changes to **🟢 Update to** and a version number when a new version is found.
 - The gray text next to the name of each section is a reminder of two keys. Hold Option (⌥) to [change settings](#changing-settings), and Shift to see each Mac's model and [open sessions in a window](#using-the-app). You can also click one of them to keep that key on, and [hide the reminder](#using-the-app).
@@ -121,7 +121,7 @@ Click the **i** next to a section's name to read what the section looks for. Cli
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="450" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button, and checkboxes named Scan SSH and Scan SMB next to the name of each section. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
+<img src="docs/images/subnet-menu.png" width="448" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button, and checkboxes named Scan SSH and Scan SMB next to the name of each section. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
 
 Point to a subnet to see what the last scan found, each with its IP address and how long it took to answer. Macs, PCs and other devices have a section each. Click a name to connect.
 
@@ -131,7 +131,7 @@ Point to a subnet to see what the last scan found, each with its IP address and 
 - A gray button means that the computer didn't answer to that in the last scan.
 - **Scan for:** shows a list of what to look for. **Scan** checks the subnet again. Both leave the menu open.
 
-<img src="docs/images/subnet-option.png" width="450" alt="The same submenu while the Option key is held, with an eye next to the name of each section and after each Scan SSH and Scan SMB checkbox, and three settings below each section">
+<img src="docs/images/subnet-option.png" width="448" alt="The same submenu while the Option key is held, with an eye next to the name of each section and after each Scan SSH and Scan SMB checkbox, and three settings below each section">
 
 Hold the Option key to change the sections:
 
