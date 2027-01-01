@@ -5,23 +5,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.34</title>
-            <pubDate>Fri, 01 Jan 2027 15:24:54 -0600</pubDate>
+            <title>1.35</title>
+            <pubDate>Fri, 01 Jan 2027 17:41:49 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>100</sparkle:version>
-            <sparkle:shortVersionString>1.34</sparkle:shortVersionString>
+            <sparkle:version>103</sparkle:version>
+            <sparkle:shortVersionString>1.35</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[You can now hide the header of each section of the menu, and **Reset All Settings** resets all settings. The sections also start in a new order.
+            <description sparkle:format="markdown"><![CDATA[The menu now shows which saved hosts are available, and you can export and import your settings. Most of these changes are settings that show while you hold Option.
 
-- **Show Section Header:** hold Option to see this checkbox in LAN Scanner, Subnet Scanners and Saved Hosts. Turn it off to hide the section's name and everything next to it. The section's rows stay in the menu. If you turn it on again, the reminder of the Option and Shift keys is as you left it
-- **Reset All Settings:** it used to remove only the saved hosts and subnets. Now it also sets everything else to how it is after a first install, such as **Show IP Address** and the order of the menu. With **Sync with iCloud** on, that reaches your other Macs too. Recent connections, **Open at Login** and **Sync with iCloud** stay as they are
-- **Order of the sections:** new installs start with LAN Scanner, then Saved Hosts, then Subnet Scanners. If you ever moved a section, your order stays. **Reset All Settings** sets the new one
+- **Available hosts:** a dot next to each saved host is green if the host answers, and gray if it doesn't. The app checks when you open the menu, and every 10 seconds while it is open. To hide the dots, turn off **Show Host Availability**. To move them, turn on **Show Availability Icon Before Host Name**
+- **Export and import:** **Export Settings…** saves your settings in a file, and **Import Settings…** replaces your settings with the ones in a file. They are the same settings that sync with iCloud. The file isn't encrypted, so anyone who opens it can read the names and addresses in it
+- **Defaults for PCs:** **Default for PCs** sets whether PCs open in full screen. It starts with what your PCs use now. **Default for Every Mac** is now called **Default for Macs**
+- **Show Available Hosts Only** and **Show Available Subnets Only:** leave out the saved hosts that don't answer, and the subnets that this Mac isn't connected to
+- **Show Hardware Icons:** turn it off to hide the pictures of computers in LAN Scanner or Saved Hosts
+- **Hide commands:** click the eye next to **Recent Connections**, **Connect to Server…**, **Check for Updates…** or **Quit Screen Share Menu**. Their keyboard shortcuts still work
+- **Key hints:** the **x** next to **⌥ edit** is now an eye, and clicking it again shows the hint in that section
+- **Command-U** checks for updates while the menu is open
+- **Reset All Settings** and the app's version show only while you hold Option
+- **Saved Hosts** says **No Saved Hosts** if the only one is the Mac you are using and **Hide This Mac** is on. It used to say **No Other Saved Hosts**
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.34/ScreenShareMenu-1.34.dmg" length="3942421" type="application/octet-stream" sparkle:edSignature="JCE9jUsL43UvakEExDHe/fBtJOAH2hGs/KQko8JZnwdEFHuvrFkjcHN0DiZ6uOCV5B3eK0c8oJci10e10zNcCA=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.35/ScreenShareMenu-1.35.dmg" length="4115411" type="application/octet-stream" sparkle:edSignature="MK9ZaL3btB/ga4w8REbpj+iJrK+OaPU/Fexq+PmX7n2yxyAqRk/hwKEkpRp9XDrr6bOjkH8eOlAyYRM9eyYmCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bIbTdZcwI5hqWnBc9FdpcKHdXH2jfY+CpO+yVYM46mCusMzUTPA75k+bHXYN1hxCtveTQPn0XinqhEY8fFQVAQ==
-length: 2332
+edSignature: qAtt/gAhlzyYDdvXR9mEAsLtShs9dP+4lgLXfvL5NmjnyApsImD4cpi4Ib6frCD5wcsTz0PdYLqPdSq80YEPCQ==
+length: 3151
 -->
