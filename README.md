@@ -34,7 +34,7 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 - **Connect to Server…:** connects to an address you type, with an optional port.
 - **Open at Login:** can start the app when you log in.
 - **Updates:** checks for a new version once a day, and offers it in the menu.
-- **iCloud:** can keep your saved hosts, subnets and connection defaults the same on all your Macs.
+- **iCloud:** can keep your saved hosts, subnets, connection defaults and the look of the menu the same on all your Macs.
 - **Menu bar icon:** in color, or in one color like the icons from Apple.
 
 ## The interface
@@ -258,7 +258,9 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Sync with iCloud.** Hold Option in the menu and turn on **Sync with iCloud** on each Mac. They must all use the same Apple Account. The first time, the app combines the lists from your Macs. If two of them have the same host or subnet, it keeps the one from the Mac that started to sync first. Subnets count as the same only if their ranges are identical, so `10.0.0.0/23` and `10.0.1.0/24` both stay, even with the same name. Delete the one you don't need.
 
-- It syncs saved hosts, subnets, the order of both, and the defaults for High Performance mode, scaling and full screen. Everything else stays on each Mac, including scan results, recent connections and permissions.
+- It syncs saved hosts, subnets, the order of both, and the defaults for High Performance mode, scaling and full screen.
+- It also syncs how the menu looks: the order of the sections, which ones are hidden, and the settings for what they show, in the menu and in each subnet's menu. **Keyboard Hints** and **Color Menu Bar Icon** sync too. The first time, each setting comes from the Mac that shared it first. Settings that you never changed don't replace the ones on your other Macs.
+- Everything else stays on each Mac, including **Hide This Mac**, **Sticky Option Key**, **Open at Login**, scan results, recent connections and permissions.
 - If you change the same host on two Macs, the newest change wins. Changes normally arrive within a few minutes.
 - Deleting a host or subnet removes it from every Mac that syncs. So does **Reset All Settings**. To clear only one Mac, turn off **Sync with iCloud** there first.
 - Turning it off leaves the settings on that Mac as they are.
