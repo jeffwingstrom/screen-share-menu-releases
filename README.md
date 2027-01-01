@@ -2,7 +2,7 @@
 
 # Screen Share Menu
 
-A macOS menu bar app for connecting to other Macs with Screen Sharing. It finds Macs on your local network, can scan other networks you choose, remembers the Macs you use, and can wake them when they are asleep.
+A macOS menu bar app for connecting to other Macs with Screen Sharing, and to Windows PCs with Microsoft's Windows App. It finds Macs on your local network, can scan other networks you choose, remembers the computers you use, and can wake them when they are asleep.
 
 **[Download the latest version](https://github.com/jeffwingstrom/screen-share-menu-releases/releases/latest)** · [What's new in each version](https://github.com/jeffwingstrom/screen-share-menu-releases/releases)
 
@@ -18,11 +18,12 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 
 ## Features
 
-- **Local Network (Bonjour):** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's icon and IP address, or its model while you hold the Shift key. Click **Save** next to one to keep it in Saved Hosts.
-- **Subnet Scanners:** can scan networks that you choose, such as an office network over a VPN, and list the Macs it finds. A green dot means that this Mac is connected to the network.
-- **SSH:** shows which of those Macs also have SSH turned on, and opens a session in Terminal. It can look for SSH on every other device too. Choose for each subnet.
-- **Info buttons:** click the **i** next to Local Network (Bonjour) or Subnet Scanners to read what it looks for and how it works.
-- **Saved Hosts:** keeps hosts you add by name, address and port. The port defaults to 5900.
+- **LAN Scanner (Macs/Bonjour):** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's icon and IP address, or its model while you hold the Shift key. Click **Save** next to one to keep it in Saved Hosts.
+- **Subnet Scanners:** can scan networks that you choose, such as an office network over a VPN, and list the Macs and Windows PCs they find. A green dot means that this Mac is connected to the network.
+- **Windows PCs:** open in Microsoft's Windows App, in a window or in full screen.
+- **SSH and file sharing:** scans can also check which computers have SSH or file sharing turned on. One click opens a session in Terminal, or the shared folders in Finder. They can look for other devices that have either one too.
+- **Info buttons:** click the **i** next to the name of a section to read what it does and how it works.
+- **Saved Hosts:** keeps Macs and PCs you add by name, address and port. The port defaults to 5900 for a Mac, and 3389 for a PC.
 - **Wake:** sends a Wake-on-LAN packet to a saved host that has a MAC address.
 - **High Performance mode:** can request Screen Sharing's High Performance mode, with one or two virtual displays. Set a default, then choose differently for any saved host.
 - **Scaling:** can turn on Screen Sharing's scaling when you connect, as a default or for one saved host.
@@ -42,16 +43,16 @@ The app is a menu in the menu bar. Its settings show in the menu while you hold 
 
 ### The menu
 
-<img src="docs/images/menu.png" width="410" alt="The menu, with sections for Local Network, Subnet Scanners and Saved Hosts, a reminder of two keys next to the name of each, and then commands and the app's version">
+<img src="docs/images/menu.png" width="410" alt="The menu, with sections for the LAN Scanner, Subnet Scanners and Saved Hosts, a reminder of two keys next to the name of each, and then commands and the app's version">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
-- **Local Network (Bonjour)** lists the computers found nearby, with the icon and IP address of each Mac. **Save** adds one to Saved Hosts, and changes to **Saved**.
-- **Subnet Scanners** lists the networks you added, with their numbers, how many Macs the last scan found, and when. The dot is green while this Mac is connected to the network, directly or over a VPN. Otherwise it is only an outline. **Scan All** appears once you have two.
-- **Saved Hosts** lists the Macs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under Local Network, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host after you confirm. Hold the Option key to turn each **x** into **Edit**. **Add Host…** opens the [host editor](#the-host-editor).
+- **LAN Scanner (Macs/Bonjour)** lists the Macs found nearby, with the icon and IP address of each one. **Save** adds one to Saved Hosts, and changes to **Saved**. Click **Saved** to take it out again.
+- **Subnet Scanners** lists the networks you added, with their numbers, how many Macs and PCs the last scan found, and when. The dot is green while this Mac is connected to the network, directly or over a VPN. Otherwise it is only an outline. **Scan All** appears once you have two.
+- **Saved Hosts** lists the Macs and PCs you keep, with their IP addresses. A host has the same icon as the Mac with its name or address under LAN Scanner, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host. Hold the Option key to turn each **x** into **Edit**. **Add Host…** opens the [host editor](#the-host-editor).
 - **Recent Connections** opens a list of the last 10 hosts, and **Connect to Server…** asks for an address.
 - **Check for Updates…** changes to **🟢 Update to** and a version number when a new version is found.
-- The gray text next to the name of each section is a reminder of two keys. Hold Option (⌥) to [change settings](#changing-settings), and Shift to see each Mac's model and [open sessions in a window](#using-the-app). You can [hide it](#using-the-app).
+- The gray text next to the name of each section is a reminder of two keys. Hold Option (⌥) to [change settings](#changing-settings), and Shift to see each Mac's model and [open sessions in a window](#using-the-app). You can also click one of them to keep that key on, and [hide the reminder](#using-the-app).
 - **Reset All Settings** is the last command. The app's version next to it is a link to the [app's page on GitHub](https://github.com/jeffwingstrom/screen-share-menu-releases).
 
 ### Changing settings
@@ -64,9 +65,9 @@ In the sections:
 
 - **The eye** hides a section or shows it again. While it is hidden, only its name shows, and only while you hold Option.
 - **The x** next to the reminder of the two keys hides it for that section.
-- **Show IP Address** shows the addresses in Local Network, for the Macs that scans find, or in Saved Hosts. Each has its own setting.
+- **Show IP Address** shows the addresses in LAN Scanner or in Saved Hosts. Each has its own setting.
+- **Show Subnet Availability** shows the dot that says whether this Mac is connected to a subnet. **Show Availability Icon Before Subnet Name** puts the dot in front of the name.
 - **Show Subnet Numbers** shows each subnet's range next to its name.
-- **Show Each Mac Only Once** lists only the fastest address of a Mac that has several.
 - **Default for Every Mac** sets what new connections use, with the same icons as the hosts below it.
 
 Each saved host shows **Edit** instead of the **x**, and the icons for its options. Click an icon to turn it on or off for that host:
@@ -78,6 +79,10 @@ Each saved host shows **Edit** instead of the **x**, and the icons for its optio
 | **High Performance** | Orange | High Performance mode is requested. The first icon turns it on and off, and the second one adds a second virtual display. **N/A** means that the host is an Intel Mac, which can't use this mode |
 
 An icon is gray while its option is off. Clicking it sets that option for the one host, so it no longer follows the default. To follow the default again, click **Edit** and choose **Use default**. While the icons show, clicking the name of a saved host does nothing, so that missing an icon doesn't open a session.
+
+A PC has only two icons, both green. The first is for full screen, and the second asks Windows App to use all of your displays. Windows App may still use only one.
+
+A subnet's menu has [settings of its own](#a-subnets-submenu).
 
 Below the sections:
 
@@ -94,11 +99,11 @@ Drag a section's header to move the section. Drag a subnet or a saved host to mo
 
 ### Seeing each Mac's model
 
-<img src="docs/images/menu-shift.png" width="410" alt="The menu while the Shift key is held, with the model of each Mac instead of its IP address, and the words in a window next to Studio">
+<img src="docs/images/menu-shift.png" width="410" alt="The menu while the Shift key is held, with the model of each Mac instead of its IP address, and the words in a window next to a Mac and a PC">
 
 Hold the Shift key while the menu is open. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model. **Edit Subnets…** changes to **Add Subnet…**, which opens the subnet editor with a new subnet ready for its name.
 
-Shift also keeps a session out of full screen, so a Mac that would open in full screen says **in a window**. See [Skip full screen once](#using-the-app).
+Shift also keeps a session out of full screen, so a Mac or PC that would open in full screen says **in a window**. See [Skip full screen once](#using-the-app).
 
 ### When full screen needs permission
 
@@ -108,27 +113,42 @@ A red dot next to a Mac means that its session would open in full screen, but ma
 
 ### Info boxes
 
-<img src="docs/images/info-box.png" width="721" alt="A box beside the menu that explains what the Subnet Scanners look for, and what the green dot means">
+<img src="docs/images/info-box.png" width="721" alt="A box beside the menu that explains what the Subnet Scanners look for, and what the gray buttons and the green dot mean">
 
 Click the **i** next to a section's name to read what the section looks for. Click it again to close the box.
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="537" alt="A subnet's submenu, with four Macs and another device with SSH. The bottom row has the time of the last scan, a choice of where to look for SSH, and a Scan button">
+<img src="docs/images/subnet-menu.png" width="460" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
 
-Point to a subnet to see the Macs in it, each with its IP address and how long it took to answer in the last scan. **SSH** appears next to a Mac that has it turned on, and opens a session in Terminal. **Other Devices with SSH** appears only if you choose **All devices** for that subnet. The bottom row says when the subnet was last scanned. **SSH scan** chooses where to look for SSH, and **Scan** checks the subnet again without closing the menu.
+Point to a subnet to see what the last scan found, each with its IP address and how long it took to answer. Macs, PCs and other devices have a section each. Click a name to connect.
+
+- **SSH** is purple if the computer has SSH turned on, and opens a session in Terminal.
+- **SMB** is blue if it has file sharing turned on, and opens its shared folders in Finder.
+- A gray button means that the computer didn't answer to that in the last scan.
+- **Scan for:** shows a list of what to look for. **Scan** checks the subnet again. Both leave the menu open.
+
+<img src="docs/images/subnet-option.png" width="460" alt="The same submenu while the Option key is held, with an eye next to the name of each section and above each column of buttons, and three settings below each section. SSH is off for the Windows PCs, so its eye is crossed out beside a gray SSH button">
+
+Hold the Option key to change the sections:
+
+- **The eye next to a name** hides the section or shows it again. Scans look only for what shows.
+- **The eye above the SSH or SMB buttons** turns them on or off for that section. While they are off, the eye is crossed out, with a gray button beside it.
+- **Show IP Address**, **Show Latency** and **Show Each Mac Only Once** are below each section. They are the same in every subnet.
+
+Drag a header to move its section in every subnet.
 
 ### The host editor
 
-<img src="docs/images/host-editor.png" width="440" alt="The Edit Host window, with the host's name, address, port, options and MAC address">
+<img src="docs/images/host-editor.png" width="440" alt="The Edit Host window, with a choice of Mac or Windows PC, and the host's name, address, port, options and MAC address">
 
-Opens from **Add Host…**, or from **Edit** next to a saved host while you hold Option. **High Performance**, **Scaling** and **Full Screen** follow the defaults unless you choose something else here. Leave the MAC address empty if you don't need to wake the Mac.
+Opens from **Add Host…**, or from **Edit** next to a saved host while you hold Option. **High Performance**, **Scaling** and **Full Screen** follow the defaults unless you choose something else here. A PC has only the choice for full screen. Leave the MAC address empty if you don't need to wake the computer.
 
 ### The subnet editor
 
-<img src="docs/images/subnet-editor.png" width="590" alt="The Edit Subnets window, with a name, range, name server and SSH scan choice for each of two subnets">
+<img src="docs/images/subnet-editor.png" width="590" alt="The Edit Subnets window, with a name, range, name server and choice of what to scan for, for each of two subnets">
 
-Opens from **Edit Subnets…** in the menu. Each subnet has a name, a range, an optional name server and an **SSH scan** choice. Drag the handles on the left to change the order in the menu. The window opens tall enough to show all of your subnets, up to 70% of the height of the screen.
+Opens from **Edit Subnets…** in the menu. Each subnet has a name, a range, an optional name server and a **Scan for** choice, which also has the SSH and file sharing choices of each section. Drag the handles on the left to change the order in the menu. The window opens tall enough to show all of your subnets, up to 70% of the height of the screen.
 
 ### The Settings window
 
@@ -136,11 +156,11 @@ Opens from **Edit Subnets…** in the menu. Each subnet has a name, a range, an 
 
 Everything you need is in the menu, but the older Settings window is still there. To open it, hold Option and choose **Settings…**, or press Command-comma while the menu is open. It has the same settings as the menu, and a few more things:
 
-- **Menu order** moves the sections without a mouse or trackpad.
+- **Menu order** and **Order of results** move the sections without a mouse or trackpad.
 - The table lists every saved host, even those that **Hide This Mac** leaves out of the menu.
 - **Send Test Wake Packet** tests [Wake](#using-the-app) for the selected host.
 
-The table shows what each host will use when you connect, including the defaults. Click an icon to switch it, and double-click a host to edit it. **IP** is in black, or white in dark mode, if you saved the host by its address. For a host saved by name, the address is gray. It was looked up while Settings was open, and is only for information, because the app connects to the name. A dash means that no address was found.
+The table shows what each host will use when you connect, including the defaults. Click an icon to switch it, and double-click a host to edit it. **IP** is in black, or white in dark mode, if you saved the host by its address. For a host saved by name, the address is gray. It was looked up while Settings was open, and is only for information, because the app connects to the name. A dash means that no address was found. **N/A** means that the option doesn't work with that Mac or PC.
 
 To change the table:
 
@@ -152,13 +172,19 @@ To change the table:
 
 **Allow local network access.** macOS asks for this the first time the app runs. Discovery and Wake need it. You can change it later in System Settings > Privacy & Security > Local Network.
 
-**Connect.** Choose a Mac from the menu. A saved host with a MAC address has a submenu with **Connect** and **Wake**.
+**Connect.** Choose a Mac or PC from the menu. A saved host with a MAC address has a submenu with **Connect** and **Wake**.
 
-**Use High Performance mode.** Hold Option and click the first orange icon next to **Default for Every Mac**, under Saved Hosts. Click the second one too for two virtual displays. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under Local Network, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
+**Connect to a Windows PC.** PCs open in Microsoft's [Windows App](https://apps.apple.com/app/id1295203466), which asks for your user name and password. If you don't have it, the menu offers to open its page in the App Store. On the PC, turn on **Remote Desktop** in Settings > System. Windows Home doesn't have it.
+
+- To add a PC, click **Save** next to one that a scan found, or choose **Add Host…** and then **Windows PC**.
+- For full screen, hold Option and click the first green icon next to the PC. It needs no permission from macOS. To skip it once, hold Shift and click the PC.
+- High Performance mode, scaling and the defaults in the menu are only for Macs.
+
+**Use High Performance mode.** Hold Option and click the first orange icon next to **Default for Every Mac**, under Saved Hosts. Click the second one too for two virtual displays. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under LAN Scanner, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
 
 **Use scaling.** Hold Option and click the blue icon next to **Default for Every Mac** to shrink the other Mac's screen to fit the window. It works with or without High Performance mode.
 
-**Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, or click **Edit** and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under Local Network, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
+**Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, or click **Edit** and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under LAN Scanner, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
 
 **Use full screen.** Hold Option and click the green icon next to **Default for Every Mac**. The session switches once you have signed in. The app needs your permission to control Screen Sharing. Until you give it, sessions open in a window, and the menu shows a red dot next to each Mac that would use full screen. Click **Open System Settings…** near the top of the menu to give it. In System Settings it's listed as **ScreenShareMenu**, and where depends on your version of macOS:
 
@@ -176,29 +202,32 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Add a host.** Click **Save** next to a discovered Mac, or choose **Add Host…**. MAC addresses can be entered as `AA:BB:CC:DD:EE:FF`, `AA-BB-CC-DD-EE-FF`, `AABB.CCDD.EEFF` or `AABBCCDDEEFF`.
 
-**Find Macs on other networks.** Choose **Add Subnet…** in the menu, which is called **Edit Subnets…** once you have one, and add a name and a range such as `10.0.1.0/24`. Each range must use private addresses and can be `/22` at the largest, which is 1,022 addresses.
+**Find computers on other networks.** Choose **Add Subnet…** in the menu, which is called **Edit Subnets…** once you have one, and add a name and a range such as `10.0.1.0/24`. Each range must use private addresses and can be `/22` at the largest, which is 1,022 addresses.
 
 - Scans run only when you ask. Click **Scan** in a subnet's submenu, or **Scan All** next to **Subnet Scanners** in the main menu, which appears once you have two subnets. The buttons leave the menu open so you can watch the results arrive. Command-R also scans all subnets, and closes the menu.
-- The menu shows how many Macs the last scan of each subnet found, and when. The app remembers these results after you quit. A Mac on the list may have gone to sleep or changed its address since then, so scan again if you can't connect.
+- Scans look for Macs and PCs at first. To change that, click the button next to **Scan for:** in the subnet's menu, and tick what you want. **All**, **None**, **Macs only**, **PCs only** and **Other Devices only** set them with one click, and leave your SSH and file sharing choices alone.
+- The menu shows how many Macs and PCs the last scan of each subnet found, and when. The app remembers these results after you quit. A computer on the list may have gone to sleep or changed its address since then, so scan again if you can't connect.
 - Each subnet's range is shown next to its name. To hide the ranges, hold Option and turn off **Show Subnet Numbers**.
 - To add another subnet, hold Shift and choose **Add Subnet…**.
 - To change the order of the subnets, drag them up or down in the menu, or in **Edit Subnets…**.
 - The app scans only through a VPN, or on a network this Mac is directly connected to. Otherwise it could contact strangers' devices on a network that uses the same addresses. If a range is larger than the network this Mac is on, the app scans only this Mac's part of it.
 - Macs show their DNS name if they have one, or else their IP address. If your usual DNS server has no full name for a Mac on your own network, the app asks the Mac itself. Otherwise, it asks the subnet's first address, which is normally the router. If names come from somewhere else, enter that server's address under **Name server** in **Edit Subnets…**.
-- Each Mac's IP address is shown next to its name, with how long it took to answer in the last scan. To hide the addresses, hold Option and turn off **Show IP Address** under Subnet Scanners.
-- A Mac with several addresses, such as Ethernet and Wi-Fi, is listed once for each. To see only the one that answered fastest, hold Option and turn on **Show Each Mac Only Once**. The app recognizes the same Mac by its full name, so addresses without one are always listed.
+- A PC without a DNS name shows the name in its Remote Desktop certificate, which is normally the PC's own name.
+- Each computer's IP address is shown next to its name, with how long it took to answer in the last scan. To hide either one, hold Option in the subnet's menu and turn off **Show IP Address** or **Show Latency** below the section.
+- A Mac with several addresses, such as Ethernet and Wi-Fi, is listed once for each. To see only the one that answered fastest, hold Option in the subnet's menu and turn on **Show Each Mac Only Once**. The app recognizes the same Mac by its full name, so addresses without one are always listed.
 - A Mac you saved is listed under the name you gave it. If you saved it with only its address as the name, its subnet lists the name found on the network instead.
 - When you save a Mac that has no name, the app asks for one.
 - A Mac that gave its own name is saved by that name, such as `studio.local`, which works only on the same network.
 - A Mac named by the router is still saved by IP address, because other DNS servers may not know its name. A Mac saved by IP address stops working if its address changes, so ask for a reserved address or a DNS name.
 - Ask whoever runs the network before you scan it, because security tools can report scans.
 
-**Connect with SSH.** Click **SSH** next to a Mac in a subnet's submenu. It opens in Terminal, which uses your user name on this Mac and asks for the password. To use another name, type `ssh name@address` in Terminal yourself.
+**Connect with SSH or open shared folders.** In a subnet's menu, hold Option and click the eye above the **SSH** or **SMB** buttons of a section to look for them there. Then scan again. Each section of each subnet has its own choice.
 
-- Each subnet has its own **SSH scan** choice: **Off**, **Macs only** or **All devices**. Change it next to the **Scan** button in the subnet's menu, or in **Edit Subnets…**. Then scan again.
-- **All devices** checks every address, so it also lists servers, routers and other devices, under **Other Devices with SSH**. Click its name or **SSH** to connect. They aren't included in the number of Macs in the menu.
-- Without **SSH** next to it, a Mac may have Remote Login turned off, or a firewall or the VPN may block TCP port 22. The app doesn't check other ports.
-- **SSH** means that a server answered, not that your account may sign in.
+- **SSH** opens in Terminal, which uses your user name on this Mac and asks for the password. To use another name, type `ssh name@address` in Terminal yourself.
+- **SMB** opens in Finder, which asks for a user name and password if it needs them.
+- To find servers, routers and other devices, tick **Other Devices** under **Scan for:**. Scans then check every address for SSH and file sharing. Click a device's name to connect with the first one it has. They aren't included in the number of Macs and PCs in the menu.
+- A gray **SSH** button can mean that Remote Login is turned off, or that a firewall or the VPN blocks TCP port 22. For **SMB**, it is File Sharing and TCP port 445. The app doesn't check other ports.
+- A colored button means that the computer answered, not that your account may sign in.
 
 **Edit a host.** Hold the Option key while the menu is open. The **x** next to each saved host turns into **Edit**, which opens that host in a window.
 
@@ -210,7 +239,9 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 **Move a section of the menu.** Drag its header up or down. You can also pick an order under **Menu order** in the [Settings window](#the-settings-window), which works without a mouse or trackpad.
 
-**Delete a host.** Click the **x** next to a saved host in the menu, then click **confirm?**. Closing the menu instead keeps the host.
+**Delete a host.** Click the **x** next to a saved host in the menu. It doesn't ask first. You can also click **Saved** next to a computer that a scanner found. To undo that, click **Save**. The host comes back with its settings if the app is sure that it is the same computer.
+
+**Keep a key on.** Click **⌥ edit** or **Shift mode** next to the name of a section to keep that key on. Its picture is filled in until you click it again or press the key.
 
 **Hide this Mac.** The menu leaves out saved hosts and recent connections that lead to the Mac you are using, such as one that syncs from your other Macs. To show them, hold Option and turn off **Hide This Mac**. The app recognizes this Mac by its own IP addresses and `127.0.0.1`. An address with a port other than 5900 always stays, because it can be a tunnel to another Mac.
 
@@ -243,7 +274,9 @@ Wait for one session to open before you connect to another Mac. The app follows 
 | --- | --- |
 | No Macs are found | Screen Sharing is turned on for the other Mac, both Macs are on the same network, and local network access is allowed. |
 | A subnet says "Not Connected to This Network" | For another network, the VPN is connected and carries traffic for that range. For your own network, the range includes this Mac's IP address. |
-| A Mac is missing from a subnet | It is awake with Screen Sharing on, its address is in the range, and the VPN allows TCP port 5900. |
+| A Mac is missing from a subnet | It is awake with Screen Sharing on, its address is in the range, and the VPN allows TCP port 5900. **Scan for:** includes Mac Screen Sharing. |
+| A PC is missing from a subnet | It is awake with Remote Desktop on, its address is in the range, and the VPN allows TCP port 3389. **Scan for:** includes Windows Remote Desktop. |
+| A PC doesn't open | Windows App from Microsoft is installed on this Mac. |
 | Macs in a subnet show only addresses | The router or name server knows their names, and the VPN allows DNS (UDP port 53) to it. If the router isn't the subnet's first address, enter it under **Name server** in **Edit Subnets…**. |
 | Wake does nothing | The MAC address belongs to the network connection the Mac is using, and both Macs are on the same local network. The packet is a broadcast, so routers normally don't forward it. "Packet sent" means it left this Mac, not that the other Mac woke up. |
 | High Performance isn't used | Both Macs have Apple silicon and macOS 14 or later, and the other Mac has no other High Performance session open. Each Mac allows only one at a time. |
@@ -255,7 +288,7 @@ Wait for one session to open before you connect to another Mac. The app follows 
 
 ## Privacy and security
 
-- The app opens connections in Apple's Screen Sharing app, which does the signing in. It never sees your passwords.
+- Connections open in Apple's Screen Sharing, Terminal and Finder, or in Microsoft's Windows App, which do the signing in. This app never sees your passwords.
 - It has no analytics. Your hosts and settings stay on your Mac, unless you turn on **Sync with iCloud**. Then they are also in your own iCloud account.
 - It scans a subnet only when you ask, and disconnects from each address without signing in.
 - Updates are signed, and the app refuses one that was changed.
