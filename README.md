@@ -18,7 +18,7 @@ Requires macOS 14 or later, on Apple silicon or Intel. High Performance mode nee
 
 ## Features
 
-- **LAN Scanner (Macs/Bonjour):** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's icon and IP address, or its model while you hold the Shift key. Click **Save** next to one to keep it in Saved Hosts.
+- **Bonjour Macs:** lists other computers on your local network that have Screen Sharing turned on, and updates as they come and go. Shows each Mac's icon and IP address, or its model while you hold the Shift key. Click **Save** next to one to keep it in Saved Hosts.
 - **Subnet Scanners:** can scan networks that you choose, such as an office network over a VPN, and list the Macs and Windows PCs they find. A green dot means that this Mac is connected to the network.
 - **Windows PCs:** open in Microsoft's Windows App, in a window or in full screen.
 - **SSH and file sharing:** scans can also check which computers have SSH or file sharing turned on. One click opens a session in Terminal, or the shared folders in Finder. They can look for other devices that have either one too.
@@ -43,12 +43,12 @@ The app is a menu in the menu bar. Its settings show in the menu while you hold 
 
 ### The menu
 
-<img src="docs/images/menu.png" width="425" alt="The menu, with sections for the LAN Scanner, Saved Hosts and Subnet Scanners, a reminder of two keys next to the name of each, and then commands">
+<img src="docs/images/menu.png" width="433" alt="The menu, with sections for Bonjour Macs, Saved Hosts and Subnet Scanners, a reminder of two keys next to the name of each, and then commands">
 
 Click the monitor and pointer in the menu bar to open it. Click a Mac to connect, or choose **Connect** in its submenu if it has one.
 
-- **LAN Scanner (Macs/Bonjour)** lists the Macs found nearby, with the icon and IP address of each one. **Save** adds one to Saved Hosts, and changes to **Saved**. Click **Saved** to take it out again.
-- **Saved Hosts** lists the Macs and PCs you keep, with their IP addresses. The dot is green if the host [is available](#using-the-app), and gray if it isn't. A host has the same icon as the Mac with its name or address under LAN Scanner, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host. Hold the Option key to turn each **x** into **Edit**. **Add Host…** opens the [host editor](#the-host-editor).
+- **Bonjour Macs** lists the Macs found nearby, with the icon and IP address of each one. **Save** adds one to Saved Hosts, and changes to **Saved**. Click **Saved** to take it out again.
+- **Saved Hosts** lists the Macs and PCs you keep, with their IP addresses. The dot is green if the host [is available](#using-the-app), and gray if it isn't. A host has the same icon as the Mac with its name or address under Bonjour Macs, and keeps it when that Mac isn't nearby. An arrow means the host has a MAC address, and opens a submenu with **Connect** and **Wake**. The **x** deletes the host. Hold the Option key to turn each **x** into **Edit**. **Add Host…** opens the [host editor](#the-host-editor).
 - **Subnet Scanners** lists the networks you added, with their numbers, how many Macs and PCs the last scan found, and when. The dot is green while this Mac is connected to the network, directly or over a VPN. Otherwise it is only an outline. **Scan All** appears once you have two.
 - **Recent Connections** opens a list of the last 10 hosts, and **Connect to Server…** asks for an address.
 - **Check for Updates…** (Command-U) changes to **🟢 Update to** and a version number when a new version is found.
@@ -57,7 +57,7 @@ Click the monitor and pointer in the menu bar to open it. Click a Mac to connect
 
 ### Changing settings
 
-<img src="docs/images/menu-option.png" width="425" alt="The menu while the Option key is held, with an eye next to the name of each section and next to four of the commands, option icons and an Edit button on each saved host, and settings with checkboxes">
+<img src="docs/images/menu-option.png" width="433" alt="The menu while the Option key is held, with an eye next to the name of each section and next to four of the commands, option icons and an Edit button on each saved host, and settings with checkboxes">
 
 Hold the Option key while the menu is open. The settings appear, and the menu stays open when you click one. To keep them there without holding the key, turn on **Sticky Option Key**. Then press Option once to show the settings, and again to hide them. The menu always opens without them.
 
@@ -65,8 +65,8 @@ In the sections:
 
 - **The eye** hides a section or shows it again. While it is hidden, only its name shows, and only while you hold Option.
 - **The other eye**, next to the reminder of the two keys, hides the reminder in that section or shows it again.
-- **Show IP Address** shows the addresses in LAN Scanner or in Saved Hosts. Each has its own setting.
-- **Show Hardware Icons** shows the picture of each computer in LAN Scanner or in Saved Hosts. Each has its own setting too.
+- **Show IP Address** shows the addresses in Bonjour Macs or in Saved Hosts. Each has its own setting.
+- **Show Hardware Icons** shows the picture of each computer in Bonjour Macs or in Saved Hosts. Each has its own setting too.
 - **Show Host Availability** shows the dot that says whether a saved host can be reached. **Show Availability Icon Before Host Name** puts the dot in front of the name.
 - **Show Available Hosts Only** leaves out the saved hosts that don't answer. They come back when they do.
 - **Show Section Header** shows the name of the section and everything next to it. While it is off, the header's place stays empty until you let go of Option.
@@ -102,11 +102,11 @@ Hold Option and Shift together to see **Settings…** too, which opens the older
 
 ### Changing the order
 
-At first, the sections are LAN Scanner, Saved Hosts and then Subnet Scanners. Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. A small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place.
+At first, the sections are Bonjour Macs, Saved Hosts and then Subnet Scanners. Drag a section's header to move the section. Drag a subnet or a saved host to move it among the others. A small handle shows when you point to something you can drag. If the Mac has a red dot, the dot stays in that place instead. The commands below the sections stay in place.
 
 ### Seeing each Mac's model
 
-<img src="docs/images/menu-shift.png" width="425" alt="The menu while the Shift key is held, with the model of each Mac instead of its IP address, and the words in a window next to a Mac and a PC">
+<img src="docs/images/menu-shift.png" width="433" alt="The menu while the Shift key is held, with the model of each Mac instead of its IP address, and the words in a window next to a Mac and a PC">
 
 Hold the Shift key while the menu is open. The IP addresses change to each Mac's model, such as **Mac Studio**, with **Intel** after it for an Intel Mac. The address stays if the app doesn't know the model. **Edit Subnets…** changes to **Add Subnet…**, which opens the subnet editor with a new subnet ready for its name.
 
@@ -120,13 +120,13 @@ A red dot next to a Mac means that its session would open in full screen, but ma
 
 ### Info boxes
 
-<img src="docs/images/info-box.png" width="736" alt="A box beside the menu that explains what the Subnet Scanners look for, and what the gray buttons and the green dot mean">
+<img src="docs/images/info-box.png" width="744" alt="A box beside the menu that explains what the Subnet Scanners look for, and what the gray buttons and the green dot mean">
 
 Click the **i** next to a section's name to read what the section looks for. Click it again to close the box.
 
 ### A subnet's submenu
 
-<img src="docs/images/subnet-menu.png" width="450" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button, and checkboxes named Scan SSH and Scan SMB next to the name of each section. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
+<img src="docs/images/subnet-menu.png" width="456" alt="A subnet's submenu, with four Macs, two Windows PCs and two other devices, each with an SSH and an SMB button, and checkboxes named Scan SSH and Scan SMB next to the name of each section. The bottom row has the time of the last scan, a choice of what to scan for, and a Scan button">
 
 Point to a subnet to see what the last scan found, each with its IP address and how long it took to answer. Macs, PCs and other devices have a section each. Click a name to connect.
 
@@ -136,7 +136,7 @@ Point to a subnet to see what the last scan found, each with its IP address and 
 - A gray button means that the computer didn't answer to that in the last scan.
 - **Scan for:** shows a list of what to look for. **Scan** checks the subnet again. Both leave the menu open.
 
-<img src="docs/images/subnet-option.png" width="450" alt="The same submenu while the Option key is held, with an eye next to the name of each section and after each Scan SSH and Scan SMB checkbox, and three settings below each section">
+<img src="docs/images/subnet-option.png" width="456" alt="The same submenu while the Option key is held, with an eye next to the name of each section and after each Scan SSH and Scan SMB checkbox, and three settings below each section">
 
 Hold the Option key to change the sections:
 
@@ -189,11 +189,11 @@ To change the table:
 - To open every PC in full screen, hold Option and click the first green icon next to **Default for PCs**, under Saved Hosts.
 - High Performance mode and scaling are only for Macs.
 
-**Use High Performance mode.** Hold Option and click the first orange icon next to **Default for Macs**, under Saved Hosts. Click the second one too for two virtual displays. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under LAN Scanner, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
+**Use High Performance mode.** Hold Option and click the first orange icon next to **Default for Macs**, under Saved Hosts. Click the second one too for two virtual displays. Both Macs need Apple silicon and macOS 14 or later. The app doesn't request the mode for a Mac that it knows is an Intel Mac, whatever you choose. It learns the model when a Mac with the same name or address appears under Bonjour Macs, and remembers it for saved hosts. Apple recommends at least 75 Mbps for one 4K display, and UDP ports 5900 to 5902 must be reachable.
 
 **Use scaling.** Hold Option and click the blue icon next to **Default for Macs** to shrink the other Mac's screen to fit the window. It works with or without High Performance mode.
 
-**Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, or click **Edit** and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under LAN Scanner, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
+**Choose differently for one Mac.** Hold the Option key in the menu and click its icons under Saved Hosts, or click **Edit** and set **High Performance**, **Scaling** or **Full Screen**. Those choices also apply when you pick the same address and port under Bonjour Macs, Subnet Scanners or Recent Connections, or type them in **Connect to Server…**.
 
 **Use full screen.** Hold Option and click the green icon next to **Default for Macs**. The session switches once you have signed in. The app needs your permission to control Screen Sharing. Until you give it, sessions open in a window, and the menu shows a red dot next to each Mac that would use full screen. Click **Open System Settings…** near the top of the menu to give it. In System Settings it's listed as **ScreenShareMenu**, and where depends on your version of macOS:
 
