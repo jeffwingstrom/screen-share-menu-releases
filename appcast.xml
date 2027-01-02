@@ -5,30 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ScreenShareMenu</title>
         <sparkle:bundleIdentifier>io.github.jeffwingstrom.ScreenShareMenu</sparkle:bundleIdentifier>
         <item>
-            <title>1.35</title>
-            <pubDate>Fri, 01 Jan 2027 17:41:49 -0600</pubDate>
+            <title>1.36</title>
+            <pubDate>Fri, 01 Jan 2027 21:37:25 -0600</pubDate>
             <link>https://github.com/jeffwingstrom/screen-share-menu-releases/releases</link>
-            <sparkle:version>103</sparkle:version>
-            <sparkle:shortVersionString>1.35</sparkle:shortVersionString>
+            <sparkle:version>104</sparkle:version>
+            <sparkle:shortVersionString>1.36</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The menu now shows which saved hosts are available, and you can export and import your settings. Most of these changes are settings that show while you hold Option.
+            <description sparkle:format="markdown"><![CDATA[The menu is shorter while you hold Option, so it fits on more screens.
 
-- **Available hosts:** a dot next to each saved host is green if the host answers, and gray if it doesn't. The app checks when you open the menu, and every 10 seconds while it is open. To hide the dots, turn off **Show Host Availability**. To move them, turn on **Show Availability Icon Before Host Name**
-- **Export and import:** **Export Settings…** saves your settings in a file, and **Import Settings…** replaces your settings with the ones in a file. They are the same settings that sync with iCloud. The file isn't encrypted, so anyone who opens it can read the names and addresses in it
-- **Defaults for PCs:** **Default for PCs** sets whether PCs open in full screen. It starts with what your PCs use now. **Default for Every Mac** is now called **Default for Macs**
-- **Show Available Hosts Only** and **Show Available Subnets Only:** leave out the saved hosts that don't answer, and the subnets that this Mac isn't connected to
-- **Show Hardware Icons:** turn it off to hide the pictures of computers in LAN Scanner or Saved Hosts
-- **Hide commands:** click the eye next to **Recent Connections**, **Connect to Server…**, **Check for Updates…** or **Quit Screen Share Menu**. Their keyboard shortcuts still work
-- **Key hints:** the **x** next to **⌥ edit** is now an eye, and clicking it again shows the hint in that section
-- **Command-U** checks for updates while the menu is open
-- **Reset All Settings** and the app's version show only while you hold Option
-- **Saved Hosts** says **No Saved Hosts** if the only one is the Mac you are using and **Hide This Mac** is on. It used to say **No Other Saved Hosts**
+- **A shorter Option menu:** more checkboxes are side by side, their rows are closer together, and **Import Settings…** and **Export Settings…** share a row
+- **Bonjour Macs** is the new name of **LAN Scanner (Macs/Bonjour)**
 
 ]]></description>
-            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.35/ScreenShareMenu-1.35.dmg" length="4115411" type="application/octet-stream" sparkle:edSignature="MK9ZaL3btB/ga4w8REbpj+iJrK+OaPU/Fexq+PmX7n2yxyAqRk/hwKEkpRp9XDrr6bOjkH8eOlAyYRM9eyYmCA=="></enclosure>
+            <enclosure url="https://github.com/jeffwingstrom/screen-share-menu-releases/releases/download/v1.36/ScreenShareMenu-1.36.dmg" length="4121222" type="application/octet-stream" sparkle:edSignature="PCrLPLb8aVvsbJh+mmpYWsoltJr7UVWmJvSkuD6MtQUfbJNqUbOI180UsIRIcyHpElCkyi+ugObbXcF0DrTkBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qAtt/gAhlzyYDdvXR9mEAsLtShs9dP+4lgLXfvL5NmjnyApsImD4cpi4Ib6frCD5wcsTz0PdYLqPdSq80YEPCQ==
-length: 3151
+edSignature: UbnOzxfUMyGHwbaeuBp6EK96kRmI2JFE0vP4k5+uh8wObnrlKHrMRQua2w1YZwPyYD6bG3rahR6v5DB+VlDbDw==
+length: 1652
 -->
